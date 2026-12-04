@@ -1,11 +1,21 @@
-:root {
+/* :root {
   --bg: #fafafa;
   --surface: #ffffff;
   --text: #1a1a1a;
   --muted: #595959;
   --accent: #1e3a5f;
   --border: #e5e5e5;
+} */
+
+:root {
+  --bg: #fec196;
+  --surface: #ffa686;
+  --text: #1a1a1a;
+  --muted: #AA767C;
+  --accent: #63474D;
+  --border: #d6a184;
 }
+
 
 * {
   box-sizing: border-box;
