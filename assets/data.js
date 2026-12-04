@@ -1,0 +1,461 @@
+// =========================================================================
+// EDITABLE SITE CONTENT (Easy to maintain for GitHub Pages deployment)
+// =========================================================================
+const SITE_DATA = {
+  email: 'alkimyasarkurtulus@gmail.com',
+  linkedin: 'https://linkedin.com/in/alkimyasarkurtulus/',
+  github: 'https://github.com/',
+
+  ui: {
+    en: {
+      brandSubtitle: 'Structural Engineering & Code',
+      nav: {
+        home: 'Home',
+        education: 'Education',
+        writings: 'Writings',
+      },
+      footerNote: 'Hosted on GitHub Pages · Built with clean, minimal structure.',
+      toastCopied: 'Email address copied to clipboard',
+      home: {
+        eyebrow: 'Civil Engineer · M.Sc. Structural Mechanics',
+        headline: 'Engineering resilient structures with analytical rigor and software.',
+        bio: 'I am Alkım Yaşar Kurtuluş, a civil engineer and structural mechanics graduate researcher at Middle East Technical University (METU). While my core focus sits at the intersection of structural engineering and programming, I view engineering and science as a unified discipline—constantly exploring computational methods, mechanics, and practical design.',
+        ctaProjects: 'Explore Projects',
+        ctaEducation: 'Academic Background',
+        ctaWritings: 'Read Writings',
+        copyEmail: 'Copy Email',
+        focusTitle: 'Core Disciplines',
+        focusItems: [
+          {
+            icon: 'compass',
+            title: 'Structural Analysis & Design',
+            desc: 'Finite element modeling, steel and reinforced concrete systems, bridge and infrastructure design.',
+          },
+          {
+            icon: 'code-2',
+            title: 'Computational Engineering',
+            desc: 'Engineering tools and numerical scripts in Python, C, and MATLAB, including interactive GUI workflows.',
+          },
+          {
+            icon: 'layers',
+            title: 'Infrastructure & BIM',
+            desc: 'Field and consultancy exposure across highway tunnels, dams, coastal structures, and rail corridors.',
+          },
+        ],
+        projectsTitle: 'Selected Projects',
+        projectsSubtitle: 'Engineering design studies and computational tools developed across academic and applied settings.',
+        filterAll: 'All',
+        filterStructural: 'Structural',
+        filterInfrastructure: 'Infrastructure',
+        filterSoftware: 'Computational',
+        viewDetails: 'View details',
+        skillsTitle: 'Technical Stack',
+        skillsGroups: [
+          { label: 'Structural & Modeling', items: ['LARSA 4D', 'AutoCAD', 'BIM', 'Finite Element Analysis', 'Structural Analysis'] },
+          { label: 'Programming & Analysis', items: ['Python', 'C', 'MATLAB', 'MATLAB GUI', 'Numerical Analysis', 'Excel Macros', 'Statistics'] },
+        ],
+      },
+      education: {
+        eyebrow: 'Academic & Professional Path',
+        title: 'Education & Experience',
+        subtitle: 'Formal training in civil engineering and structural mechanics, supported by teaching assistantships and field engineering internships.',
+        degreesTitle: 'Degrees',
+        experienceTitle: 'Teaching & Engineering Experience',
+        courseworkTitle: 'Selected Advanced Coursework',
+        activitiesTitle: 'Leadership & Extracurriculars',
+        languagesTitle: 'Languages',
+        languages: [
+          { name: 'Turkish', level: 'Native' },
+          { name: 'English', level: 'Advanced' },
+        ],
+      },
+      writings: {
+        eyebrow: 'Notes, Essays & Technical Reflections',
+        title: 'Writings',
+        subtitle: 'Long-form essays and engineering notes. Most articles are written in Turkish, with selected technical pieces in English.',
+        searchPlaceholder: 'Search articles by title, topic, or keyword...',
+        langFilterLabel: 'Article language:',
+        langAll: 'All',
+        langTr: 'Türkçe',
+        langEn: 'English',
+        readMore: 'Read article',
+        emptyState: 'No articles match your current filter.',
+        resetFilters: 'Reset filters',
+        starterNote: 'Starter layout with sample essays — replace items in SITE_DATA.articles to publish your own pieces.',
+        writtenInTrNotice: 'This article is written in Turkish.',
+        writtenInEnNotice: 'This article is written in English.',
+        minRead: 'min read',
+      },
+      modal: {
+        location: 'Location',
+        scope: 'Scope & Methods',
+        tools: 'Tools & Focus',
+      },
+    },
+    tr: {
+      brandSubtitle: 'Yapı Mühendisliği ve Yazılım',
+      nav: {
+        home: 'Anasayfa',
+        education: 'Eğitim',
+        writings: 'Yazılar',
+      },
+      footerNote: 'GitHub Pages üzerinde yayında · Sade ve düzenli arayüz.',
+      toastCopied: 'E-posta adresi panoya kopyalandı',
+      home: {
+        eyebrow: 'İnşaat Mühendisi · Yapı Mekaniği Yüksek Lisans',
+        headline: 'Analitik disiplin ve yazılım ile dayanıklı yapılar tasarlamak.',
+        bio: 'Ben Alkım Yaşar Kurtuluş. Orta Doğu Teknik Üniversitesi (ODTÜ) İnşaat Mühendisliği mezunu ve Yapı Mekaniği alanında yüksek lisans araştırmacısıyım. Temel ilgi alanlarım yapı mühendisliği ve programlama olsa da mühendisliği ve bilimi bir bütün olarak görüyor, hesaplamalı yöntemler ve farklı disiplinler arasında köprü kurmaya çalışıyorum.',
+        ctaProjects: 'Projeleri İncele',
+        ctaEducation: 'Eğitim Geçmişi',
+        ctaWritings: 'Yazıları Oku',
+        copyEmail: 'E-postayı Kopyala',
+        focusTitle: 'Odak Alanları',
+        focusItems: [
+          {
+            icon: 'compass',
+            title: 'Yapı Analizi ve Tasarım',
+            desc: 'Sonlu elemanlar modellemesi, çelik ve betonarme sistemler, köprü ve üstyapı tasarımı.',
+          },
+          {
+            icon: 'code-2',
+            title: 'Hesaplamalı Mühendislik',
+            desc: 'Python, C ve MATLAB ile sayısal analiz araçları, mühendislik betikleri ve arayüz geliştirme.',
+          },
+          {
+            icon: 'layers',
+            title: 'Altyapı ve BIM',
+            desc: 'Karayolu tünelleri, barajlar, kıyı yapıları ve raylı sistem projelerinde saha ve danışmanlık deneyimi.',
+          },
+        ],
+        projectsTitle: 'Seçili Projeler',
+        projectsSubtitle: 'Akademik ve uygulamalı çalışmalarda geliştirilen mühendislik tasarımları ve hesaplama araçları.',
+        filterAll: 'Tümü',
+        filterStructural: 'Yapı',
+        filterInfrastructure: 'Altyapı',
+        filterSoftware: 'Hesaplamalı',
+        viewDetails: 'Detayları gör',
+        skillsTitle: 'Teknik Yetkinlikler',
+        skillsGroups: [
+          { label: 'Yapı ve Modelleme', items: ['LARSA 4D', 'AutoCAD', 'BIM', 'Sonlu Elemanlar Analizi', 'Yapı Analizi'] },
+          { label: 'Programlama ve Sayısal Analiz', items: ['Python', 'C', 'MATLAB', 'MATLAB GUI', 'Sayısal Analiz', 'Excel Makroları', 'İstatistik'] },
+        ],
+      },
+      education: {
+        eyebrow: 'Akademik ve Mesleki Yolculuk',
+        title: 'Eğitim ve Deneyim',
+        subtitle: 'İnşaat mühendisliği ve yapı mekaniği alanındaki akademik eğitim, asistanlık görevleri ve saha stajları.',
+        degreesTitle: 'Akademik Dereceler',
+        experienceTitle: 'Asistanlık ve Mühendislik Deneyimi',
+        courseworkTitle: 'Seçili İleri Düzey Dersler',
+        activitiesTitle: 'Topluluk ve Liderlik',
+        languagesTitle: 'Yabancı Diller',
+        languages: [
+          { name: 'Türkçe', level: 'Anadil' },
+          { name: 'İngilizce', level: 'İleri Düzey' },
+        ],
+      },
+      writings: {
+        eyebrow: 'Notlar, Denemeler ve Teknik Yazılar',
+        title: 'Yazılar',
+        subtitle: 'Mühendislik, bilim ve yazılım üzerine yazılar. Yazıların büyük çoğunluğu Türkçe olup seçili teknik notlar İngilizce olarak paylaşılmaktadır.',
+        searchPlaceholder: 'Başlık, konu veya anahtar kelime ile ara...',
+        langFilterLabel: 'Yazı dili:',
+        langAll: 'Tümü',
+        langTr: 'Türkçe',
+        langEn: 'English',
+        readMore: 'Yazıyı oku',
+        emptyState: 'Seçili filtrelere uyan yazı bulunamadı.',
+        resetFilters: 'Filtreleri sıfırla',
+        starterNote: 'Örnek yazılarla hazırlanmış şablon — kendi yazılarınızı yayınlamak için SITE_DATA.articles dizisini güncelleyebilirsiniz.',
+        writtenInTrNotice: 'Bu yazı Türkçe olarak kaleme alınmıştır.',
+        writtenInEnNotice: 'Bu yazı İngilizce olarak kaleme alınmıştır.',
+        minRead: 'dk okuma',
+      },
+      modal: {
+        location: 'Konum',
+        scope: 'Kapsam ve Yöntem',
+        tools: 'Araçlar ve Odak',
+      },
+    },
+  },
+
+  projects: [
+    {
+      id: 'spectral-matlab',
+      category: 'software',
+      year: '2022',
+      location: { en: 'METU · Computational', tr: 'ODTÜ · Hesaplamalı' },
+      title: {
+        en: 'Spectral Acceleration Computation with MATLAB GUI',
+        tr: 'MATLAB GUI ile Spektral İvme Hesabı',
+      },
+      summary: {
+        en: 'Interactive desktop tool built in MATLAB for computing seismic response spectra from ground motion records.',
+        tr: 'Yer hareketi kayıtlarından tepki spektrumu hesaplamak için MATLAB ile geliştirilen etkileşimli masaüstü aracı.',
+      },
+      details: {
+        en: 'Designed and implemented a numerical solver and graphical user interface in MATLAB to process earthquake acceleration time histories, evaluate single-degree-of-freedom (SDOF) oscillator responses across damping ratios, and plot spectral acceleration curves cleanly for structural analysis workflows.',
+        tr: 'Deprem ivme zaman serilerini işlemek, farklı sönüm oranları için tek serbestlik dereceli (SDOF) sistem tepkilerini sayısal olarak çözmek ve yapısal analiz süreçleri için spektral ivme eğrilerini üretmek amacıyla MATLAB ortamında grafik arayüzlü bir hesaplama aracı geliştirildi.',
+      },
+      tags: ['MATLAB', 'MATLAB GUI', 'Seismic Analysis', 'Numerical Methods'],
+    },
+    {
+      id: 'steel-bridge',
+      category: 'structural',
+      year: '2022',
+      location: { en: 'Gölbaşı / Ankara', tr: 'Gölbaşı / Ankara' },
+      title: {
+        en: 'Steel Pedestrian Bridge Design',
+        tr: 'Çelik Yaya Köprüsü Tasarımı',
+      },
+      summary: {
+        en: 'Structural modeling, load-path evaluation, and member sizing for a steel pedestrian overpass in Gölbaşı, Ankara.',
+        tr: 'Ankara Gölbaşı bölgesi için çelik yaya üstgeçidinin yapısal modellemesi, yük aktarımı ve kesit tasarımı.',
+      },
+      details: {
+        en: 'Developed the 3D structural model and evaluated gravity, pedestrian, wind, and seismic load combinations. Checked serviceability deflections, vibration limits, and steel connection detailing in alignment with modern bridge design criteria.',
+        tr: 'Üç boyutlu yapısal model oluşturularak düşey yük, yaya, rüzgar ve deprem yük kombinasyonları değerlendirildi. Kullanılabilirlik sehim sınırları, titreşim kriterleri ve çelik birleşim detayları incelendi.',
+      },
+      tags: ['Steel Structures', 'Bridge Design', 'Structural Analysis', 'AutoCAD'],
+    },
+    {
+      id: 'cfrd-dam',
+      category: 'infrastructure',
+      year: '2022',
+      location: { en: 'Sivrice / Elazığ', tr: 'Sivrice / Elazığ' },
+      title: {
+        en: 'Concrete Faced Rockfill Dam (CFRD)',
+        tr: 'Ön Yüzü Beton Kaplı Kaya Dolgu Baraj (CFRD)',
+      },
+      summary: {
+        en: 'Preliminary engineering, embankment zoning, and dam behavior assessment for a site in Sivrice, Elazığ.',
+        tr: 'Elazığ Sivrice lokasyonu için ön yüzü beton kaplı kaya dolgu barajın ön tasarımı, gövde zonlaması ve davranış analizi.',
+      },
+      details: {
+        en: 'Investigated site topography and seismicity to establish embankment geometry, transition zones, concrete face slab thickness, and stability considerations under static and seismic reservoir loading.',
+        tr: 'Saha topografyası ve depremselliği dikkate alınarak dolgu gövde geometrisi, geçiş zonları, beton kaplama kalınlığı ve statik/dinamik rezervuar yükleri altındaki stabilite koşulları değerlendirildi.',
+      },
+      tags: ['Dam Safety', 'Geotechnical', 'Hydraulic Structures'],
+    },
+    {
+      id: 'rc-office',
+      category: 'structural',
+      year: '2021',
+      location: { en: 'Silifke / Mersin', tr: 'Silifke / Mersin' },
+      title: {
+        en: 'Reinforced Concrete Office Building',
+        tr: 'Betonarme Ofis Binası Tasarımı',
+      },
+      summary: {
+        en: 'Multi-story reinforced concrete framing design, seismic detailing, and structural drawings for Silifke, Mersin.',
+        tr: 'Mersin Silifke için çok katlı betonarme ofis yapısının taşıyıcı sistem tasarımı ve deprem detaylandırması.',
+      },
+      details: {
+        en: 'Completed structural system layout, slab-beam-column proportioning, shear wall placement, and reinforcement detailing to satisfy strength and ductility requirements under seismic actions.',
+        tr: 'Taşıyıcı sistem düzeni, döşeme-kiriş-kolon boyutlandırması, perde yerleşimi ve deprem yönetmeliği süneklik koşullarına uygun donatı detaylandırması gerçekleştirildi.',
+      },
+      tags: ['Reinforced Concrete', 'Seismic Detailing', 'AutoCAD'],
+    },
+    {
+      id: 'yacht-marina',
+      category: 'infrastructure',
+      year: '2021',
+      location: { en: 'Alaplı / Zonguldak', tr: 'Alaplı / Zonguldak' },
+      title: {
+        en: 'Yacht Marina & Coastal Protection',
+        tr: 'Yat Limanı ve Kıyı Yapıları',
+      },
+      summary: {
+        en: 'Breakwater layout, wave climate evaluation, and berth planning for a coastal yacht marina in Alaplı, Zonguldak.',
+        tr: 'Zonguldak Alaplı kıyı şeridi için dalgakıran yerleşimi, dalga iklimi değerlendirmesi ve bağlama planlaması.',
+      },
+      details: {
+        en: 'Assessed Black Sea wave characteristics to size rubble-mound breakwater armor layers, optimize harbor entrance orientation for wave tranquility, and organize functional marina basin geometry.',
+        tr: 'Karadeniz dalga karakteristiği incelenerek taş dolgu dalgakıran koruma tabakası boyutlandırıldı, liman ağzı yönelimi ve iç havuz yerleşimi dalga sakinliği hedefiyle optimize edildi.',
+      },
+      tags: ['Coastal Engineering', 'Harbor Design', 'Hydrology'],
+    },
+    {
+      id: 'highway-project',
+      category: 'infrastructure',
+      year: '2021',
+      location: { en: 'Regional Corridor', tr: 'Bölgesel Koridor' },
+      title: {
+        en: '3–5 km Highway Alignment Project',
+        tr: '3–5 km Karayolu Güzergâh Projesi',
+      },
+      summary: {
+        en: 'Horizontal and vertical geometric design, cross-sections, and earthwork balance for a multi-kilometer highway segment.',
+        tr: 'Çok kilometreli bir karayolu kesiti için yatay-düşey kurp tasarımı, enkesitler ve kazı-dolgu dengelemesi.',
+      },
+      details: {
+        en: 'Selected optimal corridor alignment respecting terrain contours, sight distances, and maximum grade constraints, followed by cut-and-fill volume balancing and drainage planning.',
+        tr: 'Arazi eğimleri, görüş mesafeleri ve maksimum boyuna eğim kısıtları gözetilerek optimum güzergâh belirlendi; kazı-dolgu hacim dengelemesi ve drenaj planlaması tamamlandı.',
+      },
+      tags: ['Highway Design', 'Geometric Alignment', 'Earthwork'],
+    },
+  ],
+
+  degrees: [
+    {
+      period: '2022 – Present',
+      periodTr: '2022 – Devam Ediyor',
+      degree: { en: 'M.Sc. in Structural Mechanics', tr: 'Yapı Mekaniği Yüksek Lisans (M.Sc.)' },
+      institution: { en: 'Middle East Technical University (METU)', tr: 'Orta Doğu Teknik Üniversitesi (ODTÜ)' },
+      location: 'Ankara, Türkiye',
+      desc: {
+        en: 'Graduate studies centered on structural mechanics, finite element modeling, numerical analysis, and computational methods in civil engineering.',
+        tr: 'Yapı mekaniği, sonlu elemanlar modellemesi, sayısal analiz ve inşaat mühendisliğinde hesaplamalı yöntemler üzerine lisansüstü çalışmalar.',
+      },
+    },
+    {
+      period: '2017 – 2022',
+      periodTr: '2017 – 2022',
+      degree: { en: 'B.Sc. in Civil Engineering', tr: 'İnşaat Mühendisliği Lisans (B.Sc.)' },
+      institution: { en: 'Middle East Technical University (METU)', tr: 'Orta Doğu Teknik Üniversitesi (ODTÜ)' },
+      location: 'Ankara, Türkiye',
+      desc: {
+        en: 'Comprehensive engineering foundation spanning structural analysis, geotechnics, hydraulics, transportation, construction management, and computer applications.',
+        tr: 'Yapı analizi, geoteknik, hidrolik, ulaştırma, yapı işletmesi ve bilgisayar uygulamalarını kapsayan kapsamlı inşaat mühendisliği eğitimi.',
+      },
+    },
+  ],
+
+  experience: [
+    {
+      period: 'Feb 2022 – Jul 2022',
+      periodTr: 'Şub 2022 – Tem 2022',
+      role: { en: 'Undergraduate Teaching Assistant', tr: 'Lisans Öğretim Asistanı' },
+      org: { en: 'Middle East Technical University (METU)', tr: 'Orta Doğu Teknik Üniversitesi (ODTÜ)' },
+      location: 'Ankara',
+      desc: {
+        en: 'Assisted students in CE461 — Computer Applications in Foundation Engineering, supporting computational modeling labs and assignments.',
+        tr: 'CE461 — Temel Mühendisliğinde Bilgisayar Uygulamaları dersinde bilgisayar destekli modelleme ve ödev süreçlerine destek sağlandı.',
+      },
+    },
+    {
+      period: 'Sep 2021 – Oct 2021',
+      periodTr: 'Eyl 2021 – Eki 2021',
+      role: { en: 'Civil Engineering Intern', tr: 'İnşaat Mühendisliği Stajyeri' },
+      org: { en: 'Avrasya Consult Joint Venture — Yüksel Proje', tr: 'Avrasya Consult Ortak Girişimi — Yüksel Proje' },
+      location: 'İstanbul (Marmaray Project Office)',
+      desc: {
+        en: 'Observed large-scale rail infrastructure consultancy workflows and engineering coordination at the Marmaray Project Office.',
+        tr: 'Marmaray Proje Ofisi bünyesinde büyük ölçekli raylı sistem altyapı danışmanlığı ve mühendislik koordinasyon süreçlerinde görev alındı.',
+      },
+    },
+    {
+      period: 'Jul 2021 – Sep 2021',
+      periodTr: 'Tem 2021 – Eyl 2021',
+      role: { en: 'Civil Engineering Intern', tr: 'İnşaat Mühendisliği Stajyeri' },
+      org: { en: 'General Directorate of Highways (KGM)', tr: 'Karayolları Genel Müdürlüğü (KGM)' },
+      location: 'Konya – Antalya Highway (Alacabel Tunnel)',
+      desc: {
+        en: 'Field engineering internship on the Alacabel Highway Tunnel construction along the Konya–Antalya corridor.',
+        tr: 'Konya–Antalya karayolu üzerindeki Alacabel Tüneli inşaatında saha mühendisliği stajı tamamlandı.',
+      },
+    },
+    {
+      period: 'Jul 2020 – Aug 2020',
+      periodTr: 'Tem 2020 – Ağu 2020',
+      role: { en: 'Civil Engineering Intern', tr: 'İnşaat Mühendisliği Stajyeri' },
+      org: { en: 'BCT Construction Architecture Engineering Consultancy', tr: 'BCT İnşaat Mimarlık Mühendislik Danışmanlık' },
+      location: 'Konya',
+      desc: {
+        en: 'Participated in construction consultancy and site supervision on the Selçuk University dormitory project.',
+        tr: 'Selçuk Üniversitesi yurt inşaatı danışmanlık ve saha kontrol süreçlerinde yer alındı.',
+      },
+    },
+    {
+      period: 'Mar 2020 – Jun 2020',
+      periodTr: 'Mar 2020 – Haz 2020',
+      role: { en: 'Student Assistant', tr: 'Öğrenci Asistanı' },
+      org: { en: 'Middle East Technical University (METU)', tr: 'Orta Doğu Teknik Üniversitesi (ODTÜ)' },
+      location: 'Ankara',
+      desc: {
+        en: 'Supported departmental academic and administrative activities at METU.',
+        tr: 'ODTÜ bünyesinde akademik ve bölüm içi çalışmalara destek sağlandı.',
+      },
+    },
+  ],
+
+  coursework: [
+    {
+      group: { en: 'Structural & Computational', tr: 'Yapı ve Hesaplamalı Yöntemler' },
+      items: [
+        { en: 'Introduction to Finite Element', tr: 'Sonlu Elemanlara Giriş' },
+        { en: 'Design of Concrete Structures', tr: 'Betonarme Yapıların Tasarımı' },
+        { en: 'Numerical Analysis', tr: 'Sayısal Analiz' },
+        { en: 'Computer Applications in Foundation Engineering', tr: 'Temel Mühendisliğinde Bilgisayar Uygulamaları' },
+      ],
+    },
+    {
+      group: { en: 'Geotechnical, Hydraulic & BIM', tr: 'Geoteknik, Hidrolik ve BIM' },
+      items: [
+        { en: 'Ground Improvement', tr: 'Zemin İyileştirme' },
+        { en: 'Dam Behavior and Safety', tr: 'Baraj Davranışı ve Güvenliği' },
+        { en: 'Coastal and Harbor Structures', tr: 'Kıyı ve Liman Yapıları' },
+        { en: 'Building Information Modelling & Applications', tr: 'Yapı Bilgi Modellemesi (BIM) ve Uygulamaları' },
+        { en: 'Statistical Methods in Hydrology', tr: 'Hidrolojide İstatistiksel Yöntemler' },
+      ],
+    },
+  ],
+
+  activities: [
+    {
+      period: 'Oct 2021 – Jun 2022',
+      periodTr: 'Eki 2021 – Haz 2022',
+      title: { en: 'Executive Board Member · METU Civil Engineering Sustainability Team', tr: 'Yönetim Kurulu Üyesi · ODTÜ İnşaat Mühendisliği Sürdürülebilirlik Topluluğu' },
+      detail: { en: 'President of Social Media & Design Commission', tr: 'Sosyal Medya ve Tasarım Komisyonu Başkanı' },
+    },
+    {
+      period: 'Nov 2017 – Oct 2018',
+      periodTr: 'Kas 2017 – Eki 2018',
+      title: { en: 'Amateur Actor · Türk Halk Bilimi Topluluğu', tr: 'Amatör Oyuncu · Türk Halk Bilimi Topluluğu' },
+      detail: { en: 'Stage performances and cultural ensemble participation at METU', tr: 'ODTÜ bünyesinde sahne çalışmaları ve kültürel etkinlikler' },
+    },
+  ],
+
+  articles: [
+    {
+      id: 'yapi-muhendisliginde-kodlama',
+      file: 'writings/yapi-muhendisliginde-kodlama.md',
+      lang: 'tr',
+      date: '2026-11-18',
+      readMinutes: 5,
+      topic: 'Mühendislik & Yazılım',
+      title: 'Yapı Mühendisliğinde Programlama Neden Bir Yan Beceri Değildir?',
+      excerpt: 'Hazır analiz yazılımlarının sınırlarını aşmak, tekrarlı hesapları otomatize etmek ve fiziksel sezgiyi sayısal yöntemlerle güçlendirmek üzerine notlar.',
+    },
+    {
+      id: 'sonlu-elemanlar-sezgisi',
+      file: 'writings/sonlu-elemanlar-sezgisi.md',
+      lang: 'tr',
+      date: '2026-10-04',
+      readMinutes: 6,
+      topic: 'Yapı Mekaniği',
+      title: 'Sonlu Elemanlar Modellerinde Ağ Kalitesi ve Mühendislik Sezgisi',
+      excerpt: 'Daha sık bir ağ her zaman daha doğru sonuç vermez. Sınır koşulları, eleman seçimi ve temel denge kontrolleri üzerine kısa bir çerçeve.',
+    },
+    {
+      id: 'bilim-ve-muhendislik-butunlugu',
+      file: 'writings/bilim-ve-muhendislik-butunlugu.md',
+      lang: 'tr',
+      date: '2026-08-22',
+      readMinutes: 4,
+      topic: 'Düşünce Notları',
+      title: 'Mühendisliği ve Bilimi Bir Bütün Olarak Okumak',
+      excerpt: 'Uzmanlaşmanın derinliği ile disiplinlerarası merakın genişliği arasında nasıl dengeli bir öğrenme düzeni kurulabilir?',
+    },
+    {
+      id: 'sdof-response-spectra-note',
+      file: 'writings/sdof-response-spectra-note.md',
+      lang: 'en',
+      date: '2026-07-11',
+      readMinutes: 5,
+      topic: 'Computational Mechanics',
+      title: 'Notes on Building a Clean Response Spectrum Solver in MATLAB',
+      excerpt: 'Practical implementation details for time-stepping integration, damping sensitivity, and structuring a maintainable GUI for seismic records.',
+    },
+  ],
+};

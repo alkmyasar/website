@@ -1,0 +1,129 @@
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.grid-blueprint {
+  background-image:
+    linear-gradient(to right, rgba(43, 76, 126, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(43, 76, 126, 0.06) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.dark .grid-blueprint {
+  background-image:
+    linear-gradient(to right, rgba(111, 163, 239, 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(111, 163, 239, 0.07) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.fade-in {
+  animation: fadeIn 0.24s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.article-prose p {
+  margin-bottom: 1.15rem;
+  line-height: 1.8;
+}
+
+.article-prose h3 {
+  font-family: 'Source Serif 4', Georgia, serif;
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-top: 1.75rem;
+  margin-bottom: 0.65rem;
+}
+
+.article-prose h2 {
+  font-family: 'Source Serif 4', Georgia, serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+}
+
+.article-prose ul,
+.article-prose ol {
+  margin-bottom: 1.15rem;
+  padding-left: 1.5rem;
+}
+
+.article-prose ul {
+  list-style-type: disc;
+}
+
+.article-prose ol {
+  list-style-type: decimal;
+}
+
+.article-prose li {
+  margin-bottom: 0.4rem;
+  line-height: 1.75;
+}
+
+.article-prose blockquote {
+  border-left: 3px solid #B85D3B;
+  padding-left: 1rem;
+  margin: 1.25rem 0;
+  font-style: italic;
+  opacity: 0.9;
+}
+
+.article-prose code {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-size: 0.85em;
+  padding: 0.15rem 0.35rem;
+  border-radius: 0.35rem;
+  background-color: rgba(43, 76, 126, 0.08);
+}
+
+.dark .article-prose code {
+  background-color: rgba(111, 163, 239, 0.14);
+}
+
+.article-prose pre {
+  margin: 1.25rem 0;
+  padding: 1rem;
+  border-radius: 0.75rem;
+  overflow-x: auto;
+  background-color: #14213D;
+  color: #EDF2F7;
+}
+
+.article-prose pre code {
+  background: transparent;
+  padding: 0;
+  color: inherit;
+}
+
+.article-prose a {
+  color: #2B4C7E;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.dark .article-prose a {
+  color: #6FA3EF;
+}
+
+.article-prose hr {
+  margin: 1.75rem 0;
+  border-color: rgba(148, 163, 184, 0.25);
+}
+
+.article-prose img {
+  border-radius: 0.75rem;
+  margin: 1.25rem 0;
+  max-width: 100%;
+}

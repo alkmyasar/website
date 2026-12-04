@@ -1,56 +1,24 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="en" class="scroll-smooth">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Alkım Yaşar Kurtuluş</title>
-  <meta name="description" content="Alkım Yaşar Kurtuluş — Personal Website">
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alkım Yaşar Kurtuluş — Civil & Structural Engineering</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="assets/tailwind-config.js"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
 </head>
-<body>
+<body data-page="home" class="bg-canvas text-ink dark:bg-darkCanvas dark:text-darkInk transition-colors duration-200 min-h-screen flex flex-col">
+  <div id="siteHeader"></div>
+  <main id="appMain" class="flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 py-10 sm:py-14"></main>
+  <div id="siteFooter"></div>
+  <div id="siteOverlays"></div>
 
-  <header>
-    <div class="container nav-wrapper">
-      <a href="index.html" class="site-title">Alkım Yaşar Kurtuluş</a>
-      <nav>
-        <ul>
-          <li><a href="index.html" class="active">Home Page</a></li>
-          <li><a href="aboutme.html">About</a></li>
-          <li><a href="calismalarim.html">Information</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
-
-  <main class="container">
-    <h1>Alkım Yaşar KURTULUŞ.</h1>
-    <p class="subtitle">M.Sc. Civil/Structural Engineer, Software Developer. Ph.D. Student in Middle East Technical University - Structural Mechanics</p>
-
-    <p>
-      Köprü mühendisliği, yapı sağlığı izleme (SHM), sonlu elemanlar modellemesi ve mühendislik yazılımları üzerine çalışıyorum. Bu sitede akademik araştırmalarımı, geliştirdiğim açık kaynak araçları ve çeşitli konulardaki yazılarımı paylaşıyorum.
-    </p>
-
-    <h2>Öne Çıkan Başlıklar</h2>
-
-    <div class="card">
-      <h3>Akademik Araştırmalar</h3>
-      <p class="card-meta">Yapı Mekaniği &bull; Yorulma Analizi &bull; Dinamik Testler</p>
-      <p>Tarihi çelik kafes demiryolu köprülerinin kalan yorulma ömrü ve operasyonel modal analiz yöntemleri üzerine çalışmalar.</p>
-      <a href="calismalarim.html" class="inline-link">Çalışmaları incele &rarr;</a>
-    </div>
-
-    <div class="card">
-      <h3>Mühendislik Yazılımları</h3>
-      <p class="card-meta">Python &bull; C# &bull; OpenSeesPy</p>
-      <p>İvmeölçer verisi işleme, sinyal analizi ve yapısal modelleme süreçlerini otomatize eden masaüstü ve web araçları.</p>
-      <a href="calismalarim.html" class="inline-link">Projeleri gör &rarr;</a>
-    </div>
-  </main>
-
-  <footer class="container">
-    <span>&copy; 2026 Alkım Yaşar Kurtuluş</span>
-    <span>Ankara, Türkiye</span>
-  </footer>
-
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
 </body>
 </html>
