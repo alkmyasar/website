@@ -8,12 +8,12 @@
 } */
 
 :root {
-  --bg: #fec196;
-  --surface: #ffa686;
-  --text: #1a1a1a;
-  --muted: #AA767C;
-  --accent: #63474D;
-  --border: #d6a184;
+  --bg: #F1F0CC;
+  --surface: #D5BF86;
+  --text: #8D775F;
+  --muted: #3F0D12;
+  --accent: #a71d31;
+  --border: #3F0D12;
 }
 
 
