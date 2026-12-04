@@ -18,8 +18,8 @@ const SITE_DATA = {
       toastCopied: 'Email address copied to clipboard',
       home: {
         eyebrow: 'M.Sc. Civil/Structural Engineer · Ph.D. Student - Structural Mechanics',
-        headline: 'Engineering resilient structures with analytical rigor and software.',
-        bio: 'I am Alkım Yaşar Kurtuluş, a structural engineer with M.Sc. and Ph.D. student at Middle East Technical University (METU).',
+        headline: 'Understanding structures, exploring ideas, and questioning what lies beneath.',
+        bio: 'I am a structural engineer and Ph.D. student in Structural Mechanics at Middle East Technical University. My work revolves around structural behaviour, bridge engineering, and research. Beyond engineering, I enjoy reading, writing, and exploring philosophy, history, and the intersections of science and thought.',
         ctaProjects: 'Explore Projects',
         ctaEducation: 'Academic Background',
         ctaWritings: 'Read Writings',
@@ -27,19 +27,19 @@ const SITE_DATA = {
         focusTitle: 'Core Disciplines',
         focusItems: [
           {
-            icon: 'compass',
-            title: 'Structural Analysis & Design',
-            desc: 'Finite element modeling, steel and reinforced concrete systems, bridge and infrastructure design.',
+            icon: 'drafting-compass',
+            title: 'Structural Mechanics',
+            desc: 'FEM, SHM, structural analysis, structural behavior',
           },
           {
             icon: 'code-2',
-            title: 'Computational Engineering',
-            desc: 'Engineering tools and numerical scripts in Python, C, and MATLAB, including interactive GUI workflows.',
+            title: 'Software Development',
+            desc: 'Engineering tools and numerical scripts in Python, C#, and MATLAB, including interactive GUI workflows.',
           },
           {
-            icon: 'layers',
-            title: 'Infrastructure & BIM',
-            desc: 'Field and consultancy exposure across highway tunnels, dams, coastal structures, and rail corridors.',
+            icon: 'book-open-text',
+            title: 'Philosophy & History',
+            desc: 'An interest in philosophical thought, religious traditions, and the history of ideas.',
           },
         ],
         projectsTitle: 'Selected Projects',
@@ -51,22 +51,23 @@ const SITE_DATA = {
         viewDetails: 'View details',
         skillsTitle: 'Technical Stack',
         skillsGroups: [
-          { label: 'Structural & Modeling', items: ['LARSA 4D', 'AutoCAD', 'BIM', 'Finite Element Analysis', 'Structural Analysis'] },
-          { label: 'Programming & Analysis', items: ['Python', 'C', 'MATLAB', 'MATLAB GUI', 'Numerical Analysis', 'Excel Macros', 'Statistics'] },
+          { label: 'Structural & Modeling', items: ['LARSA 4D', 'AutoCAD', 'BIM', 'FEM', 'Advanced Structural Analysis', 'Digital Twin','Bridges'] },
+          { label: 'Programming & Analysis', items: ['Python', 'C#', 'MATLAB', 'Numerical Analysis', 'Statistics', 'Optimization', 'GUI'] },
         ],
       },
       education: {
         eyebrow: 'Academic & Professional Path',
         title: 'Education & Experience',
-        subtitle: 'Formal training in civil engineering and structural mechanics, supported by teaching assistantships and field engineering internships.',
+        subtitle: 'Formal training in civil engineering and structural mechanics.',
         degreesTitle: 'Degrees',
-        experienceTitle: 'Teaching & Engineering Experience',
+        experienceTitle: 'Experience',
         courseworkTitle: 'Selected Advanced Coursework',
         activitiesTitle: 'Leadership & Extracurriculars',
         languagesTitle: 'Languages',
         languages: [
           { name: 'Turkish', level: 'Native' },
           { name: 'English', level: 'Advanced' },
+          { name: 'German', level: 'Beginner' },
         ],
       },
       writings: {
@@ -198,101 +199,6 @@ const SITE_DATA = {
         tr: 'Deprem ivme zaman serilerini işlemek, farklı sönüm oranları için tek serbestlik dereceli (SDOF) sistem tepkilerini sayısal olarak çözmek ve yapısal analiz süreçleri için spektral ivme eğrilerini üretmek amacıyla MATLAB ortamında grafik arayüzlü bir hesaplama aracı geliştirildi.',
       },
       tags: ['MATLAB', 'MATLAB GUI', 'Seismic Analysis', 'Numerical Methods'],
-    },
-    {
-      id: 'steel-bridge',
-      category: 'structural',
-      year: '2022',
-      location: { en: 'Gölbaşı / Ankara', tr: 'Gölbaşı / Ankara' },
-      title: {
-        en: 'Steel Pedestrian Bridge Design',
-        tr: 'Çelik Yaya Köprüsü Tasarımı',
-      },
-      summary: {
-        en: 'Structural modeling, load-path evaluation, and member sizing for a steel pedestrian overpass in Gölbaşı, Ankara.',
-        tr: 'Ankara Gölbaşı bölgesi için çelik yaya üstgeçidinin yapısal modellemesi, yük aktarımı ve kesit tasarımı.',
-      },
-      details: {
-        en: 'Developed the 3D structural model and evaluated gravity, pedestrian, wind, and seismic load combinations. Checked serviceability deflections, vibration limits, and steel connection detailing in alignment with modern bridge design criteria.',
-        tr: 'Üç boyutlu yapısal model oluşturularak düşey yük, yaya, rüzgar ve deprem yük kombinasyonları değerlendirildi. Kullanılabilirlik sehim sınırları, titreşim kriterleri ve çelik birleşim detayları incelendi.',
-      },
-      tags: ['Steel Structures', 'Bridge Design', 'Structural Analysis', 'AutoCAD'],
-    },
-    {
-      id: 'cfrd-dam',
-      category: 'infrastructure',
-      year: '2022',
-      location: { en: 'Sivrice / Elazığ', tr: 'Sivrice / Elazığ' },
-      title: {
-        en: 'Concrete Faced Rockfill Dam (CFRD)',
-        tr: 'Ön Yüzü Beton Kaplı Kaya Dolgu Baraj (CFRD)',
-      },
-      summary: {
-        en: 'Preliminary engineering, embankment zoning, and dam behavior assessment for a site in Sivrice, Elazığ.',
-        tr: 'Elazığ Sivrice lokasyonu için ön yüzü beton kaplı kaya dolgu barajın ön tasarımı, gövde zonlaması ve davranış analizi.',
-      },
-      details: {
-        en: 'Investigated site topography and seismicity to establish embankment geometry, transition zones, concrete face slab thickness, and stability considerations under static and seismic reservoir loading.',
-        tr: 'Saha topografyası ve depremselliği dikkate alınarak dolgu gövde geometrisi, geçiş zonları, beton kaplama kalınlığı ve statik/dinamik rezervuar yükleri altındaki stabilite koşulları değerlendirildi.',
-      },
-      tags: ['Dam Safety', 'Geotechnical', 'Hydraulic Structures'],
-    },
-    {
-      id: 'rc-office',
-      category: 'structural',
-      year: '2021',
-      location: { en: 'Silifke / Mersin', tr: 'Silifke / Mersin' },
-      title: {
-        en: 'Reinforced Concrete Office Building',
-        tr: 'Betonarme Ofis Binası Tasarımı',
-      },
-      summary: {
-        en: 'Multi-story reinforced concrete framing design, seismic detailing, and structural drawings for Silifke, Mersin.',
-        tr: 'Mersin Silifke için çok katlı betonarme ofis yapısının taşıyıcı sistem tasarımı ve deprem detaylandırması.',
-      },
-      details: {
-        en: 'Completed structural system layout, slab-beam-column proportioning, shear wall placement, and reinforcement detailing to satisfy strength and ductility requirements under seismic actions.',
-        tr: 'Taşıyıcı sistem düzeni, döşeme-kiriş-kolon boyutlandırması, perde yerleşimi ve deprem yönetmeliği süneklik koşullarına uygun donatı detaylandırması gerçekleştirildi.',
-      },
-      tags: ['Reinforced Concrete', 'Seismic Detailing', 'AutoCAD'],
-    },
-    {
-      id: 'yacht-marina',
-      category: 'infrastructure',
-      year: '2021',
-      location: { en: 'Alaplı / Zonguldak', tr: 'Alaplı / Zonguldak' },
-      title: {
-        en: 'Yacht Marina & Coastal Protection',
-        tr: 'Yat Limanı ve Kıyı Yapıları',
-      },
-      summary: {
-        en: 'Breakwater layout, wave climate evaluation, and berth planning for a coastal yacht marina in Alaplı, Zonguldak.',
-        tr: 'Zonguldak Alaplı kıyı şeridi için dalgakıran yerleşimi, dalga iklimi değerlendirmesi ve bağlama planlaması.',
-      },
-      details: {
-        en: 'Assessed Black Sea wave characteristics to size rubble-mound breakwater armor layers, optimize harbor entrance orientation for wave tranquility, and organize functional marina basin geometry.',
-        tr: 'Karadeniz dalga karakteristiği incelenerek taş dolgu dalgakıran koruma tabakası boyutlandırıldı, liman ağzı yönelimi ve iç havuz yerleşimi dalga sakinliği hedefiyle optimize edildi.',
-      },
-      tags: ['Coastal Engineering', 'Harbor Design', 'Hydrology'],
-    },
-    {
-      id: 'highway-project',
-      category: 'infrastructure',
-      year: '2021',
-      location: { en: 'Regional Corridor', tr: 'Bölgesel Koridor' },
-      title: {
-        en: '3–5 km Highway Alignment Project',
-        tr: '3–5 km Karayolu Güzergâh Projesi',
-      },
-      summary: {
-        en: 'Horizontal and vertical geometric design, cross-sections, and earthwork balance for a multi-kilometer highway segment.',
-        tr: 'Çok kilometreli bir karayolu kesiti için yatay-düşey kurp tasarımı, enkesitler ve kazı-dolgu dengelemesi.',
-      },
-      details: {
-        en: 'Selected optimal corridor alignment respecting terrain contours, sight distances, and maximum grade constraints, followed by cut-and-fill volume balancing and drainage planning.',
-        tr: 'Arazi eğimleri, görüş mesafeleri ve maksimum boyuna eğim kısıtları gözetilerek optimum güzergâh belirlendi; kazı-dolgu hacim dengelemesi ve drenaj planlaması tamamlandı.',
-      },
-      tags: ['Highway Design', 'Geometric Alignment', 'Earthwork'],
     },
   ],
 
