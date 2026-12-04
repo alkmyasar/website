@@ -8,18 +8,18 @@ const SITE_DATA = {
 
   ui: {
     en: {
-      brandSubtitle: 'Structural Engineering & Code',
+      brandSubtitle: 'M.Sc. Structural Engineer',
       nav: {
         home: 'Home',
         education: 'Education',
         writings: 'Writings',
       },
-      footerNote: 'Hosted on GitHub Pages · Built with clean, minimal structure.',
+      footerNote: 'Pulsanti Operietur',
       toastCopied: 'Email address copied to clipboard',
       home: {
-        eyebrow: 'Civil Engineer · M.Sc. Structural Mechanics',
+        eyebrow: 'M.Sc. Civil/Structural Engineer · Ph.D. Student - Structural Mechanics',
         headline: 'Engineering resilient structures with analytical rigor and software.',
-        bio: 'I am Alkım Yaşar Kurtuluş, a civil engineer and structural mechanics graduate researcher at Middle East Technical University (METU). While my core focus sits at the intersection of structural engineering and programming, I view engineering and science as a unified discipline—constantly exploring computational methods, mechanics, and practical design.',
+        bio: 'I am Alkım Yaşar Kurtuluş, a structural engineer with M.Sc. and Ph.D. student at Middle East Technical University (METU).',
         ctaProjects: 'Explore Projects',
         ctaEducation: 'Academic Background',
         ctaWritings: 'Read Writings',
