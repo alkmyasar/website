@@ -1,6 +1,6 @@
 # Alkım Yaşar Kurtuluş — Kişisel Web Sitesi
 
-GitHub Pages üzerinde herhangi bir derleme (build) adımı gerektirmeden çalışan, çok sayfalı (EN/TR) ve Markdown destekli kişisel web sitesi.
+GitHub Pages üzerinde herhangi bir derleme (build) adımı gerektirmeden çalışan, çok sayfalı (EN/TR) ve Markdown destekli kişisel portfolyo ve yazı arşivi.
 
 ---
 
@@ -8,14 +8,15 @@ GitHub Pages üzerinde herhangi bir derleme (build) adımı gerektirmeden çalı
 
 ```text
 .
-├── index.html                        # Anasayfa (Hakkımda, Odak Alanları, Projeler, Yetkinlikler)
+├── index.html                        # Anasayfa (Hakkımda, Odak Alanları, Teknik Yetkinlikler)
+├── projects.html                     # Projeler (Dinamik kategori filtreleri ve detay penceresi)
 ├── education.html                    # Eğitim, Deneyim, Dersler, Topluluklar, Diller
 ├── writings.html                     # Yazılar (Arama, dil filtresi ve Markdown okuyucu)
 ├── README.md                         # Kullanım ve bakım kılavuzu
 ├── assets/
 │   ├── styles.css                    # Özel CSS ve Markdown (.article-prose) stilleri
 │   ├── tailwind-config.js            # Tailwind renk paleti ve font yapılandırması
-│   ├── data.js                       # Tüm içerik verisi (metinler, projeler, eğitim, yazı indeksi)
+│   ├── data.js                       # Tüm içerik verisi (metinler, projeler, kategoriler, eğitim, yazı indeksi)
 │   └── app.js                        # Ortak header/footer, tema, dil yönetimi ve sayfa mantığı
 └── writings/                         # Markdown (.md) formatındaki tüm yazılar
     ├── yapi-muhendisliginde-kodlama.md
@@ -28,7 +29,7 @@ GitHub Pages üzerinde herhangi bir derleme (build) adımı gerektirmeden çalı
 
 ## Yerelde (Bilgisayarda) Çalıştırma
 
-Yazılar tarayıcıda `fetch()` ile `writings/` klasöründeki `.md` dosyalarından okunur. Bu nedenle HTML dosyalarına doğrudan çift tıklayarak (`file://`) açarsanız tarayıcı güvenlik politikası (CORS) nedeniyle yazılar yüklenmez. Yerelde test etmek için bir yerel sunucu kullanın:
+Yazılar tarayıcıda `fetch()` ile `writings/` klasöründeki `.md` dosyalarından okunur. Bu nedenle HTML dosyalarına doğrudan çift tıklayarak (`file://`) açarsanız tarayıcı güvenlik politikası (CORS) nedeniyle yazılar yüklenmez. Yerelde önizleme yapmak için proje klasöründe yerel bir sunucu başlatın:
 
 **Seçenek 1 — Python ile:**
 ```bash
@@ -59,7 +60,7 @@ VS Code içinde `index.html` dosyasına sağ tıklayıp **Open with Live Server*
 
 ```javascript
 {
-  id: 'yeni-yazim',                      // Benzersiz kısa kimlik (dosya adıyla aynı olabilir)
+  id: 'yeni-yazim',                      // Benzersiz kısa kimlik
   file: 'writings/yeni-yazim.md',        // .md dosyasının yolu
   lang: 'tr',                            // 'tr' veya 'en'
   date: '2026-12-05',                    // YYYY-AA-GG formatında tarih
@@ -70,28 +71,44 @@ VS Code içinde `index.html` dosyasına sağ tıklayıp **Open with Live Server*
 },
 ```
 
-#### Yazı düzenleme
-- Metni değiştirmek için yalnızca `writings/<dosya-adi>.md` dosyasını düzenleyin.
-- Başlık, tarih, özet veya kategori değiştirmek için `assets/data.js` içindeki ilgili kaydı güncelleyin.
+#### Yazı düzenleme ve silme
+- **Metni düzenlemek için:** Yalnızca `writings/<dosya-adi>.md` dosyasını güncelleyin.
+- **Başlık/tarih/özet düzenlemek için:** `assets/data.js` içindeki ilgili kaydı güncelleyin.
+- **Yazıyı silmek için:** Hem `SITE_DATA.articles` içindeki `{ ... }` bloğunu hem de `writings/` klasöründeki `.md` dosyasını silin.
 
-#### Yazı silme
-1. `assets/data.js` içindeki `SITE_DATA.articles` dizisinden ilgili `{ ... }` bloğunu silin.
-2. `writings/` klasöründeki ilgili `.md` dosyasını silin.
-
-> **Not:** Yazılar sayfasının altındaki şablon bilgi kutusunu kaldırmak isterseniz `assets/app.js` içindeki `renderWritingsPage()` fonksiyonunun sonundaki `starterNote` bloğunu silebilirsiniz.
+> **Not:** Yazılar sayfasının altındaki şablon bilgi kutusunu kaldırmak için `assets/app.js` içindeki `renderWritingsPage()` fonksiyonunun sonundaki `starterNote` bloğunu silebilirsiniz.
 
 ---
 
-### 2. Projeler (`assets/data.js`)
+### 2. Projeler ve Dinamik Kategori Yönetimi (`projects.html` ve `assets/data.js`)
 
-`SITE_DATA.projects` dizisine yeni bir nesne ekleyin veya mevcut bir nesneyi silin:
+Projeler sayfasındaki filtre butonları ve proje kartlarının tamamı `assets/data.js` dosyasından yönetilir; kategori eklemek veya değiştirmek için `assets/app.js` dosyasına dokunmanıza gerek yoktur.
+
+#### Kategorileri düzenleme / yeni kategori ekleme
+`assets/data.js` içindeki `SITE_DATA.projectCategories` dizisini düzenleyin:
+
+```javascript
+projectCategories: [
+  { key: 'all', label: { en: 'All', tr: 'Tümü' } },
+  { key: 'bridges', label: { en: 'Bridges', tr: 'Köprüler' } },
+  { key: 'retrofitting', label: { en: 'Seismic Retrofitting', tr: 'Deprem Güçlendirme' } },
+  { key: 'shm', label: { en: 'SHM & Field Testing', tr: 'SHM ve Saha Testleri' } },
+],
+```
+
+- `key: 'all'` her zaman ilk sırada kalmalıdır (tüm projeleri gösterir).
+- Yeni bir kategori eklemek için `{ key: 'benzersiz-anahtar', label: { en: '...', tr: '...' } }` satırı eklemeniz yeterlidir.
+- Filtre barını tamamen kaldırmak isterseniz `assets/app.js` içindeki `renderProjectsPage()` fonksiyonundan `<!-- Filter Bar -->` bloğunu silebilirsiniz.
+
+#### Yeni proje ekleme / çıkarma
+`assets/data.js` içindeki `SITE_DATA.projects` dizisine yeni bir nesne ekleyin veya mevcut bir nesneyi silin:
 
 ```javascript
 {
   id: 'proje-kisa-ad',
-  category: 'structural', // 'structural', 'infrastructure' veya 'software'
+  category: 'bridges', // Tek kategori: 'bridges' | Birden fazla kategori: ['bridges', 'shm']
   year: '2026',
-  location: { en: 'Ankara, Türkiye', tr: 'Ankara, Türkiye' },
+  location: { en: 'Ankara, TÜRKİYE', tr: 'Ankara, TÜRKİYE' },
   title: {
     en: 'Project Title in English',
     tr: 'Projenin Türkçe Başlığı',
@@ -104,12 +121,13 @@ VS Code içinde `index.html` dosyasına sağ tıklayıp **Open with Live Server*
     en: 'Detailed explanation shown inside the project modal.',
     tr: 'Detay penceresinde (modal) görünecek uzun açıklama.',
   },
-  tags: ['Python', 'OpenSeesPy', 'Bridge Engineering'],
+  tags: ['Eurocode', 'SHM', 'LARSA 4D'],
 },
 ```
 
-- `category` değeri filtre butonlarıyla eşleşir: `'structural'`, `'infrastructure'`, `'software'`.
-- Yeni bir proje eklediğinizde hem EN hem TR alanlarını doldurun.
+- `category` değeri `projectCategories` içindeki `key` değerleriyle birebir eşleşmelidir.
+- Bir projenin birden fazla filtrede görünmesi için `category` alanını dizi olarak yazabilirsiniz: `category: ['bridges', 'shm']`.
+- **Sayfa üst başlığı ve alt açıklaması:** `SITE_DATA.ui.en.projectsPage` ve `SITE_DATA.ui.tr.projectsPage` altından düzenlenir.
 
 ---
 
@@ -150,8 +168,22 @@ Tüm akademik ve mesleki veriler iki dilli (`en` / `tr`) olarak `assets/data.js`
 
 ---
 
-### 5. Tasarım, Renkler ve Fontlar
+### 5. İkonlar, Logo, Favicon ve Tasarım
 
+#### Arayüz ikonları (Lucide Icons)
+Sitedeki tüm ikonlar [lucide.dev/icons](https://lucide.dev/icons) kütüphanesini kullanır.
+- **Anasayfa "Odak Alanları" ikonları:** `assets/data.js` içinde hem `en` hem `tr` altındaki `focusItems` dizisindeki `icon` adını değiştirin (ör. `'drafting-compass'`, `'code-2'`, `'book-open-text'`).
+- **Menü, footer ve buton ikonları:** `assets/app.js` içinde `data-lucide="..."` değerlerini değiştirin.
+
+#### Özel logo, görsel ve favicon
+- **Sol üstteki `AYK` logosu:** `assets/app.js` içindeki `renderLayoutShell()` fonksiyonunda `AYK` yazan `<span>` bloğunu kendi `<img src="assets/images/logo.svg" ...>` veya `<svg>` kodunuzla değiştirebilirsiniz.
+- **Anasayfadaki köprü kafes (truss) çizimi:** `assets/app.js` içindeki `renderHomePage()` fonksiyonunda `<svg viewBox="0 0 220 140" ...>` bloğunu başka bir SVG veya profil fotoğrafıyla değiştirebilirsiniz.
+- **Favicon (sekme ikonu):** `assets/favicon.svg` (veya `.png`) dosyasını ekleyip tüm HTML dosyalarının (`index.html`, `projects.html`, `education.html`, `writings.html`) `<head>` etiketine şu satırı ekleyin:
+  ```html
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  ```
+
+#### Renkler, fontlar ve varsayılan dil
 - **Renk paleti ve fontlar:** `assets/tailwind-config.js` dosyasındaki `theme.extend.colors` ve `theme.extend.fontFamily` alanlarını düzenleyin.
 - **Markdown yazı stilleri ve animasyonlar:** `assets/styles.css` dosyasını düzenleyin.
 - **Varsayılan dil:** `assets/app.js` başındaki `state.lang` değerini `'en'` veya `'tr'` olarak değiştirebilirsiniz (kullanıcının seçtiği dil tarayıcıda `localStorage` ile hatırlanır).

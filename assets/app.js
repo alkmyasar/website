@@ -364,15 +364,15 @@ function renderProjectsPage() {
 
   const filteredProjects = SITE_DATA.projects.filter((p) => {
     if (state.projectFilter === 'all') return true;
-    return p.category === state.projectFilter;
+    return Array.isArray(p.category)
+      ? p.category.includes(state.projectFilter)
+      : p.category === state.projectFilter;
   });
 
-  const filters = [
-    { key: 'all', label: h.filterAll },
-    { key: 'structural', label: h.filterStructural },
-    { key: 'infrastructure', label: h.filterInfrastructure },
-    { key: 'software', label: h.filterSoftware },
-  ];
+  const filters = (SITE_DATA.projectCategories || []).map((c) => ({
+    key: c.key,
+    label: c.label[lang],
+  }));
 
   return `
     <div class="space-y-10 fade-in">

@@ -194,7 +194,11 @@ const SITE_DATA = {
       },
     },
   },
-
+  projectCategories: [
+      { key: 'all', label: { en: 'All', tr: 'Tümü' } },
+      { key: 'structural', label: { en: 'Structural', tr: 'Yapısal' } },
+      { key: 'monitoring', label: { en: 'SHM', tr: 'YSİ' } },
+    ],
   projects: [
     {
       id: 'usak-bridges',
@@ -335,27 +339,27 @@ const SITE_DATA = {
       year: '2023',
       location: { en: 'Karabük, TÜRKİYE', tr: 'Karabük, TÜRKİYE' },
       title: {
-        en: 'Damper Effectiveness Testing and Vibration Analysis at Kazan Soda Plant',
-        tr: 'Kazan Soda Fabrika Binası Damper Etkinliği Testleri ve Titreşim Analizi',
+        en: 'Rail Stress Monitoring and Field Testing on 13 Railway Bridges in Karabük',
+        tr: 'Karabük\'teki 13 Demiryolu Köprüsünde Ray Gerilimi İzleme ve Saha Testleri',
       },
       summary: {
-        en: 'Field testing and accelerometer-based vibration analysis to quantify damper effectiveness and vibration reduction at the Kazan Soda factory building.',
-        tr: 'Kazan Soda fabrika binasında ivmeölçer ölçümleri ve titreşim analizleriyle damperlerin titreşim azaltma etkinliğinin belirlenmesi.',
+        en: 'Field testing of acceleration and braking induced rail stresses across 13 railway bridges in Karabük using personally fabricated strain gauges under varying active and inactive locomotive configurations.',
+        tr: 'Karabük\'teki 13 demiryolu köprüsünde bizzat ürettiğim strain gauge\'ler kullanılarak, farklı aktif/pasif lokomotif konfigürasyonlarında ivmelenme ve frenleme kaynaklı ray gerilimlerinin saha testleriyle incelenmesi.',
       },
       details: {
-        en: 'Conducted on-site vibration testing and dynamic data analysis to evaluate the effectiveness of structural dampers installed in the Kazan Soda factory building. Acceleration responses were recorded using accelerometers under operational conditions, and signal processing analyses were performed to quantify the level of vibration attenuation achieved by the damping system.',
-        tr: 'Kazan Soda fabrika binasında yer alan sönümleyicilerin (damperlerin) etkinliğini değerlendirmek amacıyla saha titreşim testleri ve dinamik veri analizleri gerçekleştirildi. İvmeölçerler yardımıyla işletme koşulları altında ivme verileri toplanarak, uygulanan sinyal işleme analizleriyle damper sisteminin yapısal titreşimleri ne ölçüde azalttığı nicel olarak ortaya konuldu.',
+        en: 'Conducted field testing across 13 railway bridges in Karabük to investigate rail stresses induced by locomotive acceleration and braking. Strain gauges that I personally fabricated were installed directly onto the rails to capture real-time longitudinal stress responses. Comparative tests were performed under different traction configurations—specifically 4 active (powered) locomotives versus 2 active and 2 inactive (unpowered) locomotives—to evaluate the impact of traction and braking forces on rail behavior.',
+        tr: 'Karabük\'teki 13 adet demiryolu köprüsünde lokomotiflerin ivmelenme ve frenleme hareketleri sırasında raylarda oluşan gerilimleri incelemek amacıyla saha testleri gerçekleştirildi. Gerçek zamanlı boyuna gerilim tepkilerini ölçmek için bizzat tarafımdan üretilen gerinim ölçerler (strain gauge) doğrudan raylara monte edildi. Çekiş ve frenleme kuvvetlerinin ray davranışı üzerindeki etkisini değerlendirmek amacıyla, 4 aktif (sıcak) lokomotif ile 2 aktif ve 2 pasif (soğuk) lokomotif konfigürasyonları altında karşılaştırmalı testler yürütüldü.',
       },
-      tags: ['Vibration Monitoring', 'Damper Performance', 'Field Testing', 'Signal Processing', 'Industrial Structures'],
+      tags: ['Railway Bridges', 'Strain Gauges', 'Field Testing', 'Rail Stress', 'Custom Instrumentation', 'Track-Bridge Interaction'],
     },
     {
       id: 'german-bridge',
       category: 'structural',
       year: '2024',
-      location: { en: 'Ankara, TÜRKİYE', tr: 'Ankara, TÜRKİYE' },
+      location: { en: 'Adıyaman, TÜRKİYE', tr: 'Adıyaman, TÜRKİYE' },
       title: {
-        en: 'Cable Force Identification and Retensioning of Gölbaşı Pedestrian-Cycling Bridge',
-        tr: 'Gölbaşı Bisiklet-Yaya Köprüsü Kablo Kuvveti Tayini ve Yeniden Germe İşlemleri',
+        en: 'Operational Modal Analysis and Field Testing of Alman Bridge',
+        tr: 'Alman Köprüsü Operasyonel Modal Analizi ve Saha Testleri',
       },
       summary: {
         en: 'Structural characterization of the Alman Bridge through on-site field testing, LVDT and accelerometer measurements, signal processing, and Operational Modal Analysis (OMA).',
@@ -366,6 +370,177 @@ const SITE_DATA = {
         tr: 'Alman Köprüsü\'nün yapısal karakteristiğini belirlemek amacıyla saha testleri ve Operasyonel Modal Analiz (OMA) çalışmaları gerçekleştirildi. İvmeölçerler ve doğrusal yer değiştirme sensörleri (LVDT) kullanılarak köprü üzerinden çevresel ve operasyonel tepki verileri toplandı. Uygulanan sinyal işleme ve modal tanımlama analizleri sonucunda köprünün doğal frekansları, mod şekilleri ve yer değiştirme davranışları tespit edilerek mevcut yapısal durumu ortaya konuldu.',
       },
       tags: ['Operational Modal Analysis (OMA)', 'Field Testing', 'Signal Processing', 'Structural Identification'],
+    },
+    {
+      id: 'varda-bridge',
+      category: 'structural',
+      year: '2024',
+      location: { en: 'Adana, TÜRKİYE', tr: 'Adana, TÜRKİYE' },
+      title: {
+        en: 'Operational Modal Analysis and Field Testing of Varda Bridge',
+        tr: 'Varda Köprüsü Operasyonel Modal Analizi ve Saha Testleri',
+      },
+      summary: {
+        en: 'Field testing, LVDT and accelerometer measurements, signal processing, and Operational Modal Analysis (OMA) to determine the structural characteristics of the Varda Bridge.',
+        tr: 'Varda Köprüsü\'nün yapısal karakteristiğini belirlemek amacıyla yapılan LVDT ve ivmeölçer ölçümleri, sinyal işleme ve Operasyonel Modal Analiz (OMA) çalışmaları.',
+      },
+      details: {
+        en: 'Performed on-site field testing and Operational Modal Analysis (OMA) on the Varda Bridge to evaluate its dynamic characteristics and structural behavior. Ambient and operational vibration and displacement data were acquired using accelerometers and Linear Variable Differential Transformers (LVDTs). Subsequent signal processing and modal analysis identified the bridge\'s natural frequencies, mode shapes, and structural responses, providing a clear assessment of its current condition.',
+        tr: 'Varda Köprüsü\'nün dinamik özelliklerini ve yapısal davranışını değerlendirmek amacıyla saha testleri ve Operasyonel Modal Analiz (OMA) gerçekleştirildi. İvmeölçerler ve doğrusal yer değiştirme sensörleri (LVDT) aracılığıyla çevresel ve operasyonel titreşim ile yer değiştirme verileri toplandı. Yapılan sinyal işleme ve modal analizler neticesinde köprünün doğal frekansları, mod şekilleri ve yapısal tepkileri belirlenerek mevcut durumu ortaya konuldu.',
+      },
+      tags: ['Operational Modal Analysis (OMA)', 'Field Testing', 'Signal Processing', 'Structural Identification'],
+    },
+    {
+      id: 'varda-bridge',
+      category: 'structural',
+      year: '2024',
+      location: { en: 'Adana, TÜRKİYE', tr: 'Adana, TÜRKİYE' },
+      title: {
+        en: 'Operational Modal Analysis and Field Testing of Varda Bridge',
+        tr: 'Varda Köprüsü Operasyonel Modal Analizi ve Saha Testleri',
+      },
+      summary: {
+        en: 'Field testing, LVDT and accelerometer measurements, signal processing, and Operational Modal Analysis (OMA) to determine the structural characteristics of the Varda Bridge.',
+        tr: 'Varda Köprüsü\'nün yapısal karakteristiğini belirlemek amacıyla yapılan LVDT ve ivmeölçer ölçümleri, sinyal işleme ve Operasyonel Modal Analiz (OMA) çalışmaları.',
+      },
+      details: {
+        en: 'Performed on-site field testing and Operational Modal Analysis (OMA) on the Varda Bridge to evaluate its dynamic characteristics and structural behavior. Ambient and operational vibration and displacement data were acquired using accelerometers and Linear Variable Differential Transformers (LVDTs). Subsequent signal processing and modal analysis identified the bridge\'s natural frequencies, mode shapes, and structural responses, providing a clear assessment of its current condition.',
+        tr: 'Varda Köprüsü\'nün dinamik özelliklerini ve yapısal davranışını değerlendirmek amacıyla saha testleri ve Operasyonel Modal Analiz (OMA) gerçekleştirildi. İvmeölçerler ve doğrusal yer değiştirme sensörleri (LVDT) aracılığıyla çevresel ve operasyonel titreşim ile yer değiştirme verileri toplandı. Yapılan sinyal işleme ve modal analizler neticesinde köprünün doğal frekansları, mod şekilleri ve yapısal tepkileri belirlenerek mevcut durumu ortaya konuldu.',
+      },
+      tags: ['Operational Modal Analysis (OMA)', 'Field Testing', 'Signal Processing', 'Structural Identification'],
+    },
+    {
+      id: 'great-meander-bridge',
+      category: 'structural',
+      year: '2024',
+      location: { en: 'Denizli, TÜRKİYE', tr: 'Denizli, TÜRKİYE' },
+      title: {
+        en: 'Fatigue Life and Reliability Assessment of Büyük Menderes Through-Girder Bridge',
+        tr: 'Büyük Menderes Köprüsü Yorulma Ömrü ve Güvenilirlik Değerlendirmesi',
+      },
+      summary: {
+        en: 'Field testing, Operational Modal Analysis (OMA), reliability index calculation, and fatigue life verification of the through-girder Büyük Menderes Bridge.',
+        tr: 'Through-girder tipteki Büyük Menderes Köprüsü\'nün saha testleri, Operasyonel Modal Analiz (OMA), güvenilirlik indisi hesabı ve yorulma tahkiki.',
+      },
+      details: {
+        en: 'Conducted a comprehensive fatigue life and structural reliability assessment for the Büyük Menderes Bridge, a through-girder type bridge. On-site field testing and Operational Modal Analysis (OMA) were performed to capture the bridge\'s actual dynamic behavior and calibrate its structural representation. Based on the experimental findings, reliability index calculations and fatigue verifications were carried out to evaluate the bridge\'s remaining service life and structural safety.',
+        tr: 'Alttan tabliyeli kirişli (through-girder) tipteki Büyük Menderes Köprüsü için kapsamlı yorulma ömrü ve yapısal güvenilirlik değerlendirmesi gerçekleştirildi. Köprünün gerçek dinamik davranışını belirlemek amacıyla saha testleri ve Operasyonel Modal Analiz (OMA) çalışmaları yapıldı. Elde edilen deneysel veriler doğrultusunda güvenilirlik indisi hesaplamaları ve yorulma tahkikleri yapılarak köprünün kalan hizmet ömrü ve yapısal güvenliği ortaya konuldu.',
+      },
+      tags: ['Fatigue Life Assessment', 'Reliability Index', 'Operational Modal Analysis (OMA)', 'Field Testing', 'Through-Girder Bridge'],
+    },
+    {
+      id: 'baspinar-girders',
+      category: 'structural',
+      year: '2024-2025',
+      location: { en: 'Adana, TÜRKİYE', tr: 'Adana, TÜRKİYE' },
+      title: {
+        en: 'Condition Assessment and Reusability Evaluation of 350 Idle Beams at Başpınar OIZ',
+        tr: 'Başpınar OSB\'deki 350 Atıl Kirişin Durum Tespiti ve Yeniden Kullanılabilirlik Değerlendirmesi',
+      },
+      summary: {
+        en: 'Structural condition verification and reusability assessment of 350 idle beams at Başpınar OIZ using LVDT and accelerometer measurements.',
+        tr: 'Başpınar OSB\'de atıl durumdaki 350 kirişin LVDT ve ivmeölçer ölçümleriyle mevcut durum tahkiki ve yeniden kullanılabilirlik değerlendirmesi.',
+      },
+      details: {
+        en: 'Conducted a structural condition assessment to evaluate the reusability of 350 idle beams at the Başpınar Organized Industrial Zone (OIZ). Using Linear Variable Differential Transformers (LVDTs) and accelerometers, field tests were performed to measure displacement and dynamic responses. The collected data were analyzed to verify the current structural integrity and stiffness of the beams, determining their suitability for reuse.',
+        tr: 'Başpınar Organize Sanayi Bölgesi\'nde (OSB) atıl durumda bulunan 350 adet kirişin yeniden kullanılabilirliğini değerlendirmek amacıyla yapısal durum tespiti gerçekleştirildi. Doğrusal yer değiştirme sensörleri (LVDT) ve ivmeölçerler kullanılarak kirişlerin yer değiştirme ve dinamik tepkilerini ölçmeye yönelik saha testleri yapıldı. Elde edilen verilerin analiziyle kirişlerin mevcut yapısal bütünlüğü ve rijitliği tahkik edilerek yeniden kullanıma uygunlukları belirlendi.',
+      },
+      tags: ['Condition Assessment', 'Field Testing', 'Signal Processing', 'Reusability Evaluation', 'Structural Verification'],
+    },
+    {
+      id: 'maras-bridge',
+      category: 'structural',
+      year: '2024-2025',
+      location: { en: 'Maraş, TÜRKİYE', tr: 'Maraş, TÜRKİYE' },
+      title: {
+        en: 'Load Transfer Verification and Field Testing of a Repaired Truss Bridge in Kahramanmaraş',
+        tr: 'Kahramanmaraş\'taki Onarılmış Kafes Köprüde Yük Aktarımı Doğrulaması ve Saha Testleri',
+      },
+      summary: {
+        en: 'Field testing of a repaired truss bridge in Kahramanmaraş using personally fabricated strain gauges to verify proper load transfer across newly replaced structural members.',
+        tr: 'Kahramanmaraş\'ta eleman değişimi yapılan kafes köprüde ürettiğim strain gauge\'ler ile saha testleri yapılarak yeni elemanlarda yük akışının doğrulanması.',
+      },
+      details: {
+        en: 'Conducted field testing on a truss bridge in Kahramanmaraş where existing structural members were cut out and replaced with newly connected elements. Using strain gauges that I personally fabricated and installed on the critical members, real-time strain responses were measured under loading. The experimental data were analyzed to verify whether proper load transfer and continuous load paths were effectively established across the newly replaced members.',
+        tr: 'Kahramanmaraş\'ta mevcut yapısal elemanları kesilerek yeni elemanlarla değiştirilen bir kafes köprüde saha testleri gerçekleştirildi. Bizzat ürettiğim gerinim ölçerlerin (strain gauge) kritik elemanlara monte edilmesiyle yükleme altındaki gerçek zamanlı gerinim tepkileri ölçüldü. Elde edilen deneysel veriler analiz edilerek, yeni bağlanan elemanlar üzerinden doğru yük akışının ve yük aktarımının sağlanıp sağlanmadığı doğrulandı.',
+      },
+      tags: ['Truss Bridge', 'Load Path Verification', 'Strain Gauges', 'Field Testing', 'Custom Instrumentation'],
+    },
+    {
+      id: 'kocaeli-culvert',
+      category: 'monitoring',
+      year: '2025-2026',
+      location: { en: 'Maraş, TÜRKİYE', tr: 'Maraş, TÜRKİYE' },
+      title: {
+        en: 'Structural Health Monitoring (SHM) Installation and Monthly Reporting for a Railway Culvert in Kocaeli',
+        tr: 'Kocaeli\'deki Demiryolu Menfezi İçin SHM Sistemi Kurulumu ve Aylık Veri Raporlaması',
+      },
+      summary: {
+        en: 'LVDT and Structural Health Monitoring (SHM) system installation, accompanied by monthly data evaluation and reporting for a railway culvert in Kocaeli.',
+        tr: 'Kocaeli\'deki bir demiryolu menfezinde LVDT ve Yapı Sağlığı İzleme (SHM) sistemi kurulumu ile aylık SHM verilerinin değerlendirilmesi ve raporlanması.',
+      },
+      details: {
+        en: 'Installed a Structural Health Monitoring (SHM) system equipped with Linear Variable Differential Transformers (LVDTs) on a culvert carrying a railway line in Kocaeli. The scope included on-site sensor instrumentation, continuous data acquisition setup, and the ongoing monthly evaluation and engineering reporting of SHM data to track structural performance and detect potential anomalies under operational railway loads.',
+        tr: 'Kocaeli ilinde üzerinden demiryolu hattı geçen bir menfezde doğrusal yer değiştirme sensörleri (LVDT) içeren Yapı Sağlığı İzleme (SHM) sistemi kurulumu gerçekleştirildi. Proje kapsamında saha sensör montajı, sürekli veri toplama altyapısının oluşturulması ve işletme altındaki yapısal performansın takibi ile olası anormalliklerin tespiti amacıyla SHM verilerinin aylık olarak değerlendirilip raporlanması süreçleri yürütüldü.',
+      },
+      tags: ['Structural Health Monitoring (SHM)', 'Railway Culvert', 'Data Analysis', 'Condition Reporting'],
+    },
+    {
+      id: 't26-tunnel',
+      category: 'monitoring',
+      year: '2025-2026',
+      location: { en: 'Maraş, TÜRKİYE', tr: 'Maraş, TÜRKİYE' },
+      title: {
+        en: 'Structural Health Monitoring (SHM) Installation and Monthly Reporting for a Railway Culvert in Kocaeli',
+        tr: 'Kocaeli\'deki Demiryolu Menfezi İçin SHM Sistemi Kurulumu ve Aylık Veri Raporlaması',
+      },
+      summary: {
+        en: 'LVDT and Structural Health Monitoring (SHM) system installation, accompanied by monthly data evaluation and reporting for a railway culvert in Kocaeli.',
+        tr: 'Kocaeli\'deki bir demiryolu menfezinde LVDT ve Yapı Sağlığı İzleme (SHM) sistemi kurulumu ile aylık SHM verilerinin değerlendirilmesi ve raporlanması.',
+      },
+      details: {
+        en: 'Installed a Structural Health Monitoring (SHM) system equipped with Linear Variable Differential Transformers (LVDTs) on a culvert carrying a railway line in Kocaeli. The scope included on-site sensor instrumentation, continuous data acquisition setup, and the ongoing monthly evaluation and engineering reporting of SHM data to track structural performance and detect potential anomalies under operational railway loads.',
+        tr: 'Kocaeli ilinde üzerinden demiryolu hattı geçen bir menfezde doğrusal yer değiştirme sensörleri (LVDT) içeren Yapı Sağlığı İzleme (SHM) sistemi kurulumu gerçekleştirildi. Proje kapsamında saha sensör montajı, sürekli veri toplama altyapısının oluşturulması ve işletme altındaki yapısal performansın takibi ile olası anormalliklerin tespiti amacıyla SHM verilerinin aylık olarak değerlendirilip raporlanması süreçleri yürütüldü.',
+      },
+      tags: ['Structural Health Monitoring (SHM)', 'Railway Culvert', 'Data Analysis', 'Condition Reporting'],
+    },
+    {
+      id: 'yht-bridge',
+      category: 'structural',
+      year: '2025-2026',
+      location: { en: 'Çorum, TÜRKİYE', tr: 'Çorum, TÜRKİYE' },
+      title: {
+        en: 'Design and Construction Consultancy for High-Speed Railway Bridges on the Delice–Çorum Line',
+        tr: 'Delice–Çorum Hızlı Tren Hattı Köprüleri Proje ve Yapım Danışmanlığı',
+      },
+      summary: {
+        en: 'Design and construction consultancy, structural modeling, and Eurocode-based verifications for multiple high-speed railway bridges on the Delice–Çorum line.',
+        tr: 'Delice–Çorum hattındaki birçok hızlı tren köprüsü için proje ve yapım danışmanlığı, yapısal modelleme ve Eurocode tabanlı kontroller.',
+      },
+      details: {
+        en: 'Provided design and construction engineering consultancy for multiple high-speed railway bridges along the Delice–Çorum line. The scope included developing detailed structural analysis models, reviewing design and construction stages, and performing Eurocode-based structural checks and verifications to ensure compliance with high-speed railway loading and safety requirements.',
+        tr: 'Delice–Çorum hızlı tren hattı üzerindeki birçok demiryolu köprüsü için proje ve yapım mühendisliği danışmanlığı verildi. Çalışma kapsamında detaylı yapısal analiz modellerinin oluşturulması, tasarım ve yapım aşamalarının incelenmesi ile yüksek hızlı tren yükleme ve güvenlik gereksinimlerine uygunluğun sağlanması amacıyla Eurocode tabanlı yapısal kontroller ve tahkikler gerçekleştirildi.',
+      },
+      tags: ['High-Speed Railway', 'Bridge Engineering', 'Design & Construction Consultancy', 'Structural Modeling', 'Eurocode'],
+    },
+    {
+      id: 'afsin-building',
+      category: 'structural',
+      year: '2026',
+      location: { en: 'Kahramanmaraş, TÜRKİYE', tr: 'Kahramanmaraş, TÜRKİYE' },
+      title: {
+        en: 'Seismic Performance Assessment of Afşin-Elbistan Thermal Power Plant Buildings',
+        tr: 'Afşin-Elbistan Termik Santrali Binaları Sismik Performans Değerlendirmesi',
+      },
+      summary: {
+        en: 'Seismic performance evaluation of reinforced concrete industrial buildings at the Afşin-Elbistan Thermal Power Plant.',
+        tr: 'Afşin-Elbistan Termik Santrali\'ndeki betonarme endüstriyel binaların sismik performans değerlendirmesi.',
+      },
+      details: {
+        en: 'Conducted seismic performance assessments for two reinforced concrete (RC) industrial buildings at the Afşin-Elbistan Thermal Power Plant. Detailed three-dimensional finite element models were developed in SAP2000 to analyze the structural behavior under earthquake loading and evaluate the buildings\' overall seismic performance and safety.',
+        tr: 'Afşin-Elbistan Termik Santrali bünyesindeki iki betonarme endüstriyel binanın sismik performans değerlendirmesi gerçekleştirildi. Yapıların deprem yükleri altındaki davranışını analiz etmek ve genel sismik performans ile güvenlik düzeylerini incelemek amacıyla SAP2000 yazılımında detaylı üç boyutlu sonlu elemanlar modelleri oluşturuldu.',
+      },
+      tags: ['Seismic Performance Assessment', 'Industrial Structures', 'Reinforced Concrete', 'SAP2000'],
     },
   ],
 
