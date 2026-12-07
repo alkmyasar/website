@@ -183,23 +183,42 @@ const SITE_DATA = {
 
   projects: [
     {
-      id: 'spectral-matlab',
-      category: 'software',
+      id: 'usak-bridges',
+      category: 'structural',
       year: '2022',
-      location: { en: 'METU · Computational', tr: 'ODTÜ · Hesaplamalı' },
+      location: { en: 'Uşak, TÜRKİYE', tr: 'Uşak, TÜRKİYE' },
       title: {
-        en: 'Spectral Acceleration Computation with MATLAB GUI',
-        tr: 'MATLAB GUI ile Spektral İvme Hesabı',
+        en: 'Fatigue Life Assessment of a Railway Bridge',
+        tr: 'Demiryolu Köprüsünün Yorulma Ömrü Tayini',
       },
       summary: {
-        en: 'Interactive desktop tool built in MATLAB for computing seismic response spectra from ground motion records.',
-        tr: 'Yer hareketi kayıtlarından tepki spektrumu hesaplamak için MATLAB ile geliştirilen etkileşimli masaüstü aracı.',
+        en: 'Fatigue life assessment of an 1896 railway bridge via field testing, digital twin calibration, and Eurocode-based reliability analysis.',
+        tr: '1896 yapımı demiryolu köprüsünün saha testleri, dijital ikiz kalibrasyonu ve Eurocode esaslı güvenilirlik analiziyle yorulma ömrü değerlendirmesi.',
       },
       details: {
-        en: 'Designed and implemented a numerical solver and graphical user interface in MATLAB to process earthquake acceleration time histories, evaluate single-degree-of-freedom (SDOF) oscillator responses across damping ratios, and plot spectral acceleration curves cleanly for structural analysis workflows.',
-        tr: 'Deprem ivme zaman serilerini işlemek, farklı sönüm oranları için tek serbestlik dereceli (SDOF) sistem tepkilerini sayısal olarak çözmek ve yapısal analiz süreçleri için spektral ivme eğrilerini üretmek amacıyla MATLAB ortamında grafik arayüzlü bir hesaplama aracı geliştirildi.',
+        en: 'The fatigue life of a railway bridge built around 1896 was assessed. The project included field testing, digital twin calibration, and Eurocode-based reliability index and fatigue calculations.',
+        tr: '1896 civarında inşa edilen bir demiryolu köprüsünün yorulma ömrü değerlendirildi. Proje kapsamında saha testleri, dijital ikiz kalibrasyonu ile Eurocode esaslı güvenilirlik indeksi ve yorulma hesaplamaları gerçekleştirildi.',
       },
-      tags: ['MATLAB', 'MATLAB GUI', 'Seismic Analysis', 'Numerical Methods'],
+      tags: ['Eurocode', 'Fatigue Assessment', 'Structural Health Monitoring', 'Reliability Index', 'Digital Twin'],
+    },
+    {
+      id: 'sabiha-gokcen',
+      category: 'structural',
+      year: '2022',
+      location: { en: 'Uşak, TÜRKİYE', tr: 'Uşak, TÜRKİYE' },
+      title: {
+        en: 'Fatigue Life Assessment of a Railway Bridge',
+        tr: 'Demiryolu Köprüsünün Yorulma Ömrü Tayini',
+      },
+      summary: {
+        en: 'Fatigue life assessment of an 1896 railway bridge via field testing, digital twin calibration, and Eurocode-based reliability analysis.',
+        tr: '1896 yapımı demiryolu köprüsünün saha testleri, dijital ikiz kalibrasyonu ve Eurocode esaslı güvenilirlik analiziyle yorulma ömrü değerlendirmesi.',
+      },
+      details: {
+        en: 'The fatigue life of a railway bridge built around 1896 was assessed. The project included field testing, digital twin calibration, and Eurocode-based reliability index and fatigue calculations.',
+        tr: '1896 civarında inşa edilen bir demiryolu köprüsünün yorulma ömrü değerlendirildi. Proje kapsamında saha testleri, dijital ikiz kalibrasyonu ile Eurocode esaslı güvenilirlik indeksi ve yorulma hesaplamaları gerçekleştirildi.',
+      },
+      tags: ['Eurocode', 'Fatigue Assessment', 'Structural Health Monitoring', 'Reliability Index', 'Digital Twin'],
     },
   ],
 
