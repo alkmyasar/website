@@ -310,6 +310,63 @@ const SITE_DATA = {
       },
       tags: ['Cable Force Identification', 'FFT Analysis', 'Field Testing'],
     },
+    {
+      id: 'kazan-soda',
+      category: 'structural',
+      year: '2023',
+      location: { en: 'Ankara, TÜRKİYE', tr: 'Ankara, TÜRKİYE' },
+      title: {
+        en: 'Damper Effectiveness Testing and Vibration Analysis at Kazan Soda Plant',
+        tr: 'Kazan Soda Fabrika Binası Damper Etkinliği Testleri ve Titreşim Analizi',
+      },
+      summary: {
+        en: 'Field testing and accelerometer-based vibration analysis to quantify damper effectiveness and vibration reduction at the Kazan Soda factory building.',
+        tr: 'Kazan Soda fabrika binasında ivmeölçer ölçümleri ve titreşim analizleriyle damperlerin titreşim azaltma etkinliğinin belirlenmesi.',
+      },
+      details: {
+        en: 'Conducted on-site vibration testing and dynamic data analysis to evaluate the effectiveness of structural dampers installed in the Kazan Soda factory building. Acceleration responses were recorded using accelerometers under operational conditions, and signal processing analyses were performed to quantify the level of vibration attenuation achieved by the damping system.',
+        tr: 'Kazan Soda fabrika binasında yer alan sönümleyicilerin (damperlerin) etkinliğini değerlendirmek amacıyla saha titreşim testleri ve dinamik veri analizleri gerçekleştirildi. İvmeölçerler yardımıyla işletme koşulları altında ivme verileri toplanarak, uygulanan sinyal işleme analizleriyle damper sisteminin yapısal titreşimleri ne ölçüde azalttığı nicel olarak ortaya konuldu.',
+      },
+      tags: ['Vibration Monitoring', 'Damper Performance', 'Field Testing', 'Signal Processing', 'Industrial Structures'],
+    },
+    {
+      id: 'karabuk-bridges',
+      category: 'structural',
+      year: '2023',
+      location: { en: 'Karabük, TÜRKİYE', tr: 'Karabük, TÜRKİYE' },
+      title: {
+        en: 'Damper Effectiveness Testing and Vibration Analysis at Kazan Soda Plant',
+        tr: 'Kazan Soda Fabrika Binası Damper Etkinliği Testleri ve Titreşim Analizi',
+      },
+      summary: {
+        en: 'Field testing and accelerometer-based vibration analysis to quantify damper effectiveness and vibration reduction at the Kazan Soda factory building.',
+        tr: 'Kazan Soda fabrika binasında ivmeölçer ölçümleri ve titreşim analizleriyle damperlerin titreşim azaltma etkinliğinin belirlenmesi.',
+      },
+      details: {
+        en: 'Conducted on-site vibration testing and dynamic data analysis to evaluate the effectiveness of structural dampers installed in the Kazan Soda factory building. Acceleration responses were recorded using accelerometers under operational conditions, and signal processing analyses were performed to quantify the level of vibration attenuation achieved by the damping system.',
+        tr: 'Kazan Soda fabrika binasında yer alan sönümleyicilerin (damperlerin) etkinliğini değerlendirmek amacıyla saha titreşim testleri ve dinamik veri analizleri gerçekleştirildi. İvmeölçerler yardımıyla işletme koşulları altında ivme verileri toplanarak, uygulanan sinyal işleme analizleriyle damper sisteminin yapısal titreşimleri ne ölçüde azalttığı nicel olarak ortaya konuldu.',
+      },
+      tags: ['Vibration Monitoring', 'Damper Performance', 'Field Testing', 'Signal Processing', 'Industrial Structures'],
+    },
+    {
+      id: 'german-bridge',
+      category: 'structural',
+      year: '2024',
+      location: { en: 'Ankara, TÜRKİYE', tr: 'Ankara, TÜRKİYE' },
+      title: {
+        en: 'Cable Force Identification and Retensioning of Gölbaşı Pedestrian-Cycling Bridge',
+        tr: 'Gölbaşı Bisiklet-Yaya Köprüsü Kablo Kuvveti Tayini ve Yeniden Germe İşlemleri',
+      },
+      summary: {
+        en: 'Structural characterization of the Alman Bridge through on-site field testing, LVDT and accelerometer measurements, signal processing, and Operational Modal Analysis (OMA).',
+        tr: 'Alman Köprüsü\'nün LVDT ve ivmeölçer ölçümleri, sinyal işleme ve Operasyonel Modal Analiz (OMA) yöntemleriyle yapısal karakteristiğinin belirlenmesi.',
+      },
+      details: {
+        en: 'Conducted field testing and Operational Modal Analysis (OMA) on the Alman Bridge to characterize its structural behavior. Using accelerometers and Linear Variable Differential Transformers (LVDTs), ambient and operational response data were collected on-site. Through signal processing and modal identification techniques, the bridge\'s dynamic properties—such as natural frequencies, mode shapes, and displacement responses—were determined to establish an accurate understanding of its structural condition.',
+        tr: 'Alman Köprüsü\'nün yapısal karakteristiğini belirlemek amacıyla saha testleri ve Operasyonel Modal Analiz (OMA) çalışmaları gerçekleştirildi. İvmeölçerler ve doğrusal yer değiştirme sensörleri (LVDT) kullanılarak köprü üzerinden çevresel ve operasyonel tepki verileri toplandı. Uygulanan sinyal işleme ve modal tanımlama analizleri sonucunda köprünün doğal frekansları, mod şekilleri ve yer değiştirme davranışları tespit edilerek mevcut yapısal durumu ortaya konuldu.',
+      },
+      tags: ['Operational Modal Analysis (OMA)', 'Field Testing', 'Signal Processing', 'Structural Identification'],
+    },
   ],
 
   degrees: [
