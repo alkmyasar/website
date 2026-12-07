@@ -236,7 +236,7 @@ const SITE_DATA = {
         en: 'Seismic performance assessment and structural strengthening of the engine hanger structures at Turkish Engine Center (TEC) were conducted. The project encompassed on-site field investigations, finite element modeling, seismic performance evaluation, and the design of retrofitting solutions to ensure compliance with seismic safety requirements.',
         tr: 'Türk Motor Merkezi (TEC) bünyesindeki motor askı yapılarının deprem performansı değerlendirmesi ve yapısal güçlendirmesi gerçekleştirildi. Proje kapsamında saha incelemeleri, sonlu elemanlar modellemesi, sismik performans analizi ve deprem güvenliği gereksinimlerini karşılamaya yönelik güçlendirme tasarımı yapıldı.',
       },
-      tags: ['Seismic Performence Evaluation', 'Retrofitting', 'LARSA'],
+      tags: ['Seismic Performance Evaluation', 'Retrofitting', 'LARSA'],
     },
     {
       id: 'karababa-bridge',
@@ -391,25 +391,6 @@ const SITE_DATA = {
       tags: ['Operational Modal Analysis (OMA)', 'Field Testing', 'Signal Processing', 'Structural Identification'],
     },
     {
-      id: 'varda-bridge',
-      category: 'structural',
-      year: '2024',
-      location: { en: 'Adana, TÜRKİYE', tr: 'Adana, TÜRKİYE' },
-      title: {
-        en: 'Operational Modal Analysis and Field Testing of Varda Bridge',
-        tr: 'Varda Köprüsü Operasyonel Modal Analizi ve Saha Testleri',
-      },
-      summary: {
-        en: 'Field testing, LVDT and accelerometer measurements, signal processing, and Operational Modal Analysis (OMA) to determine the structural characteristics of the Varda Bridge.',
-        tr: 'Varda Köprüsü\'nün yapısal karakteristiğini belirlemek amacıyla yapılan LVDT ve ivmeölçer ölçümleri, sinyal işleme ve Operasyonel Modal Analiz (OMA) çalışmaları.',
-      },
-      details: {
-        en: 'Performed on-site field testing and Operational Modal Analysis (OMA) on the Varda Bridge to evaluate its dynamic characteristics and structural behavior. Ambient and operational vibration and displacement data were acquired using accelerometers and Linear Variable Differential Transformers (LVDTs). Subsequent signal processing and modal analysis identified the bridge\'s natural frequencies, mode shapes, and structural responses, providing a clear assessment of its current condition.',
-        tr: 'Varda Köprüsü\'nün dinamik özelliklerini ve yapısal davranışını değerlendirmek amacıyla saha testleri ve Operasyonel Modal Analiz (OMA) gerçekleştirildi. İvmeölçerler ve doğrusal yer değiştirme sensörleri (LVDT) aracılığıyla çevresel ve operasyonel titreşim ile yer değiştirme verileri toplandı. Yapılan sinyal işleme ve modal analizler neticesinde köprünün doğal frekansları, mod şekilleri ve yapısal tepkileri belirlenerek mevcut durumu ortaya konuldu.',
-      },
-      tags: ['Operational Modal Analysis (OMA)', 'Field Testing', 'Signal Processing', 'Structural Identification'],
-    },
-    {
       id: 'great-meander-bridge',
       category: 'structural',
       year: '2024',
@@ -491,18 +472,18 @@ const SITE_DATA = {
       year: '2025-2026',
       location: { en: 'Maraş, TÜRKİYE', tr: 'Maraş, TÜRKİYE' },
       title: {
-        en: 'Structural Health Monitoring (SHM) Installation and Monthly Reporting for a Railway Culvert in Kocaeli',
-        tr: 'Kocaeli\'deki Demiryolu Menfezi İçin SHM Sistemi Kurulumu ve Aylık Veri Raporlaması',
+        en: 'Structural Health Monitoring (SHM) of Inter-Segment Movements in T26 Tunnel',
+        tr: 'T26 Tüneli Segmentler Arası Hareketliliklerin Yapı Sağlığı İzleme (SHM) ve Raporlaması',
       },
       summary: {
-        en: 'LVDT and Structural Health Monitoring (SHM) system installation, accompanied by monthly data evaluation and reporting for a railway culvert in Kocaeli.',
-        tr: 'Kocaeli\'deki bir demiryolu menfezinde LVDT ve Yapı Sağlığı İzleme (SHM) sistemi kurulumu ile aylık SHM verilerinin değerlendirilmesi ve raporlanması.',
+        en: 'Structural Health Monitoring (SHM) and reporting of inter-segment movements in the T26 Tunnel using tiltmeters, LVDTs, and personally fabricated strain gauges.',
+        tr: 'T26 Tüneli\'nde tiltmetre, LVDT ve bizzat ürettiğim strain gauge\'ler kullanılarak tünel segmentleri arası hareketliliklerin izlenmesi ve raporlanması.',
       },
       details: {
-        en: 'Installed a Structural Health Monitoring (SHM) system equipped with Linear Variable Differential Transformers (LVDTs) on a culvert carrying a railway line in Kocaeli. The scope included on-site sensor instrumentation, continuous data acquisition setup, and the ongoing monthly evaluation and engineering reporting of SHM data to track structural performance and detect potential anomalies under operational railway loads.',
-        tr: 'Kocaeli ilinde üzerinden demiryolu hattı geçen bir menfezde doğrusal yer değiştirme sensörleri (LVDT) içeren Yapı Sağlığı İzleme (SHM) sistemi kurulumu gerçekleştirildi. Proje kapsamında saha sensör montajı, sürekli veri toplama altyapısının oluşturulması ve işletme altındaki yapısal performansın takibi ile olası anormalliklerin tespiti amacıyla SHM verilerinin aylık olarak değerlendirilip raporlanması süreçleri yürütüldü.',
+        en: 'Monitored and reported relative movements between tunnel lining segments in the T26 Tunnel using a comprehensive Structural Health Monitoring (SHM) setup. Instrumentation included tiltmeters, Linear Variable Differential Transformers (LVDTs), and strain gauges that I personally fabricated. Continuous measurement data were analyzed and compiled into periodic engineering reports to track inter-segment displacements, tilt variations, and structural behavior.',
+        tr: 'T26 Tüneli\'nde tünel segmentleri arasındaki göreceli hareketlilikler kapsamlı bir Yapı Sağlığı İzleme (SHM) sistemiyle izlendi ve raporlandı. Enstrümantasyon kapsamında tiltmetreler, doğrusal yer değiştirme sensörleri (LVDT) ve bizzat tarafımdan üretilen gerinim ölçerler (strain gauge) kullanıldı. Elde edilen sürekli ölçüm verileri analiz edilerek segmentler arası yer değiştirmelerin, eğim değişimlerinin ve yapısal davranışın takibi amacıyla düzenli mühendislik raporları hazırlandı.',
       },
-      tags: ['Structural Health Monitoring (SHM)', 'Railway Culvert', 'Data Analysis', 'Condition Reporting'],
+      tags: ['Structural Health Monitoring (SHM)', 'Tunnel Monitoring', 'Data Analysis', 'Custom Instrumentation'],
     },
     {
       id: 'yht-bridge',
@@ -522,6 +503,25 @@ const SITE_DATA = {
         tr: 'Delice–Çorum hızlı tren hattı üzerindeki birçok demiryolu köprüsü için proje ve yapım mühendisliği danışmanlığı verildi. Çalışma kapsamında detaylı yapısal analiz modellerinin oluşturulması, tasarım ve yapım aşamalarının incelenmesi ile yüksek hızlı tren yükleme ve güvenlik gereksinimlerine uygunluğun sağlanması amacıyla Eurocode tabanlı yapısal kontroller ve tahkikler gerçekleştirildi.',
       },
       tags: ['High-Speed Railway', 'Bridge Engineering', 'Design & Construction Consultancy', 'Structural Modeling', 'Eurocode'],
+    },
+    {
+      id: 'aso-bridge',
+      category: 'structural',
+      year: '2026',
+      location: { en: 'Kahramanmaraş, TÜRKİYE', tr: 'Kahramanmaraş, TÜRKİYE' },
+      title: {
+        en: 'Root cause investigation, on-site field measurements, vibration evaluation, and engineering mitigation recommendations for the Ankara Chamber of Industry (ASO) bridges.',
+        tr: 'Ankara Sanayi Odası (ASO) köprülerindeki titreşim probleminin sebeplerinin irdelenmesi, saha ölçümleriyle değerlendirilmesi ve çözüm önerilerinin sunulması.',
+      },
+      summary: {
+        en: 'Seismic performance evaluation of reinforced concrete industrial buildings at the Afşin-Elbistan Thermal Power Plant.',
+        tr: 'Afşin-Elbistan Termik Santrali\'ndeki betonarme endüstriyel binaların sismik performans değerlendirmesi.',
+      },
+      details: {
+        en: 'Investigated excessive vibration issues on the Ankara Chamber of Industry (ASO) bridges to identify their underlying causes. On-site vibration measurements were conducted under operational conditions, and the collected data were analyzed to evaluate the severity and dynamic characteristics of the vibrations. Based on the experimental findings, engineering mitigation strategies and practical solutions were proposed to resolve the vibration problem.',
+        tr: 'Ankara Sanayi Odası (ASO) köprülerinde yaşanan titreşim problemlerinin temel nedenlerini belirlemek amacıyla kapsamlı bir inceleme gerçekleştirildi. İşletme koşulları altında yapılan saha ölçümleriyle elde edilen veriler analiz edilerek titreşimlerin şiddeti ve dinamik özellikleri değerlendirildi. Deneysel bulgular doğrultusunda titreşim problemini gidermeye yönelik mühendislik çözümleri ve iyileştirme önerileri sunuldu.',
+      },
+      tags: ['Vibration Analysis', 'Field Measurements', 'Root Cause Investigation', 'Vibration Mitigation'],
     },
     {
       id: 'afsin-building',
