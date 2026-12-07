@@ -38,6 +38,7 @@ function renderLayoutShell() {
 
         <nav aria-label="Primary" class="hidden md:flex items-center gap-1">
           <a href="index.html" data-route="home" class="nav-link px-3.5 py-2 rounded-lg text-sm font-medium transition-colors"></a>
+          <a href="projects.html" data-route="projects" class="nav-link px-3.5 py-2 rounded-lg text-sm font-medium transition-colors"></a>
           <a href="education.html" data-route="education" class="nav-link px-3.5 py-2 rounded-lg text-sm font-medium transition-colors"></a>
           <a href="writings.html" data-route="writings" class="nav-link px-3.5 py-2 rounded-lg text-sm font-medium transition-colors"></a>
         </nav>
@@ -61,6 +62,7 @@ function renderLayoutShell() {
 
       <div id="mobileNav" class="hidden md:hidden border-t border-line dark:border-darkLine bg-surface dark:bg-darkSurface px-4 py-3 space-y-1">
         <a href="index.html" data-route="home" class="mobile-nav-link block w-full text-left px-3 py-2.5 rounded-lg text-sm font-medium transition-colors"></a>
+        <a href="projects.html" data-route="projects" class="mobile-nav-link block w-full text-left px-3 py-2.5 rounded-lg text-sm font-medium transition-colors"></a>
         <a href="education.html" data-route="education" class="mobile-nav-link block w-full text-left px-3 py-2.5 rounded-lg text-sm font-medium transition-colors"></a>
         <a href="writings.html" data-route="writings" class="mobile-nav-link block w-full text-left px-3 py-2.5 rounded-lg text-sm font-medium transition-colors"></a>
       </div>
@@ -198,13 +200,16 @@ function formatDate(isoDate, lang) {
 // RENDER HEADER & NAVIGATION STATE
 // =========================================================================
 function renderChrome() {
-  const t = SITE_DATA.ui[state.lang];
+  const lang = state.lang;
+  const t = SITE_DATA.ui[lang];
+  const fallbackProjectsLabel = lang === 'tr' ? 'Projeler' : 'Projects';
+
   document.getElementById('brandSubtitle').textContent = t.brandSubtitle;
   document.getElementById('footerNote').textContent = t.footerNote;
 
   document.querySelectorAll('.nav-link').forEach((link) => {
     const r = link.dataset.route;
-    link.textContent = t.nav[r];
+    link.textContent = t.nav[r] || (r === 'projects' ? fallbackProjectsLabel : r);
     if (r === state.route) {
       link.className = 'nav-link px-3.5 py-2 rounded-lg text-sm font-medium bg-ink text-canvas dark:bg-darkSteel dark:text-darkCanvas transition-colors';
     } else {
@@ -214,7 +219,7 @@ function renderChrome() {
 
   document.querySelectorAll('.mobile-nav-link').forEach((link) => {
     const r = link.dataset.route;
-    link.textContent = t.nav[r];
+    link.textContent = t.nav[r] || (r === 'projects' ? fallbackProjectsLabel : r);
     if (r === state.route) {
       link.className = 'mobile-nav-link block w-full text-left px-3 py-2.5 rounded-lg text-sm font-medium bg-ink text-canvas dark:bg-darkSteel dark:text-darkCanvas transition-colors';
     } else {
@@ -240,18 +245,6 @@ function renderHomePage() {
   const lang = state.lang;
   const h = SITE_DATA.ui[lang].home;
 
-  const filteredProjects = SITE_DATA.projects.filter((p) => {
-    if (state.projectFilter === 'all') return true;
-    return p.category === state.projectFilter;
-  });
-
-  const filters = [
-    { key: 'all', label: h.filterAll },
-    { key: 'structural', label: h.filterStructural },
-    { key: 'infrastructure', label: h.filterInfrastructure },
-    { key: 'software', label: h.filterSoftware },
-  ];
-
   return `
     <div class="space-y-16 fade-in">
       <!-- Hero Section -->
@@ -269,10 +262,10 @@ function renderHomePage() {
               ${h.bio}
             </p>
             <div class="flex flex-wrap items-center gap-3 pt-2">
-              <button type="button" id="heroScrollProjects" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-ink dark:bg-darkSteel text-canvas dark:text-darkCanvas text-sm font-medium hover:opacity-90 transition-opacity">
+              <a href="projects.html" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-ink dark:bg-darkSteel text-canvas dark:text-darkCanvas text-sm font-medium hover:opacity-90 transition-opacity">
                 <span>${h.ctaProjects}</span>
-                <i data-lucide="arrow-down" class="w-4 h-4"></i>
-              </button>
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </a>
               <a href="education.html" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-line dark:border-darkLine bg-canvas dark:bg-darkCanvas text-sm font-medium text-ink dark:text-darkInk hover:border-steel dark:hover:border-darkSteel transition-colors">
                 <span>${h.ctaEducation}</span>
               </a>
@@ -337,58 +330,6 @@ function renderHomePage() {
         </div>
       </section>
 
-      <!-- Selected Projects -->
-      <section id="projectsSection" class="space-y-6 scroll-mt-24">
-        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
-          <div class="space-y-1.5">
-            <h2 class="font-serif text-2xl font-semibold tracking-tight">${h.projectsTitle}</h2>
-            <p class="text-sm text-muted dark:text-darkMuted">${h.projectsSubtitle}</p>
-          </div>
-          <div class="flex flex-wrap gap-1.5">
-            ${filters.map((f) => {
-              const active = state.projectFilter === f.key;
-              return `
-                <button type="button" data-project-filter="${f.key}" class="px-3 py-1.5 rounded-lg text-xs font-medium transition-colors ${
-                  active
-                    ? 'bg-ink text-canvas dark:bg-darkSteel dark:text-darkCanvas'
-                    : 'bg-surface dark:bg-darkSurface border border-line dark:border-darkLine text-muted dark:text-darkMuted hover:text-ink dark:hover:text-darkInk'
-                }">${f.label}</button>
-              `;
-            }).join('')}
-          </div>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-          ${filteredProjects.map((p) => `
-            <article class="group rounded-2xl border border-line dark:border-darkLine bg-surface dark:bg-darkSurface p-6 flex flex-col justify-between gap-5 hover:border-steel dark:hover:border-darkSteel transition-colors">
-              <div class="space-y-3">
-                <div class="flex items-center justify-between gap-2 text-xs font-mono text-muted dark:text-darkMuted">
-                  <span class="text-copper dark:text-darkCopper">${p.location[lang]}</span>
-                  <span>${p.year}</span>
-                </div>
-                <h3 class="font-serif text-lg font-semibold leading-snug group-hover:text-steel dark:group-hover:text-darkSteel transition-colors">
-                  ${p.title[lang]}
-                </h3>
-                <p class="text-sm text-muted dark:text-darkMuted leading-relaxed">
-                  ${p.summary[lang]}
-                </p>
-              </div>
-              <div class="space-y-4">
-                <div class="flex flex-wrap gap-1.5">
-                  ${p.tags.map((tag) => `
-                    <span class="px-2.5 py-0.5 rounded-md bg-canvas dark:bg-darkCanvas border border-line dark:border-darkLine text-[11px] font-mono text-muted dark:text-darkMuted">${tag}</span>
-                  `).join('')}
-                </div>
-                <button type="button" data-open-project="${p.id}" class="inline-flex items-center gap-1.5 text-xs font-semibold text-steel dark:text-darkSteel hover:underline">
-                  <span>${h.viewDetails}</span>
-                  <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
-                </button>
-              </div>
-            </article>
-          `).join('')}
-        </div>
-      </section>
-
       <!-- Technical Stack -->
       <section class="rounded-2xl border border-line dark:border-darkLine bg-surface dark:bg-darkSurface p-6 sm:p-8 space-y-6">
         <h2 class="font-serif text-2xl font-semibold tracking-tight">${h.skillsTitle}</h2>
@@ -410,7 +351,88 @@ function renderHomePage() {
 }
 
 // =========================================================================
-// PAGE 2: EDUCATION (education.html)
+// PAGE 2: PROJECTS (projects.html)
+// =========================================================================
+function renderProjectsPage() {
+  const lang = state.lang;
+  const h = SITE_DATA.ui[lang].home;
+  const pp = SITE_DATA.ui[lang].projectsPage || {
+    eyebrow: lang === 'tr' ? 'Mühendislik ve Hesaplamalı Çalışmalar' : 'Engineering & Computational Work',
+    title: h.projectsTitle,
+    subtitle: h.projectsSubtitle,
+  };
+
+  const filteredProjects = SITE_DATA.projects.filter((p) => {
+    if (state.projectFilter === 'all') return true;
+    return p.category === state.projectFilter;
+  });
+
+  const filters = [
+    { key: 'all', label: h.filterAll },
+    { key: 'structural', label: h.filterStructural },
+    { key: 'infrastructure', label: h.filterInfrastructure },
+    { key: 'software', label: h.filterSoftware },
+  ];
+
+  return `
+    <div class="space-y-10 fade-in">
+      <!-- Page Header -->
+      <section class="space-y-3 border-b border-line dark:border-darkLine pb-8">
+        <div class="text-xs font-mono uppercase tracking-wider text-copper dark:text-darkCopper font-medium">${pp.eyebrow}</div>
+        <h1 class="font-serif text-3xl sm:text-4xl font-bold tracking-tight">${pp.title}</h1>
+        <p class="text-sm sm:text-base text-muted dark:text-darkMuted max-w-2xl leading-relaxed">${pp.subtitle}</p>
+      </section>
+
+      <!-- Filter Bar -->
+      <div class="flex flex-wrap gap-1.5">
+        ${filters.map((f) => {
+          const active = state.projectFilter === f.key;
+          return `
+            <button type="button" data-project-filter="${f.key}" class="px-3.5 py-1.5 rounded-lg text-xs font-medium transition-colors ${
+              active
+                ? 'bg-ink text-canvas dark:bg-darkSteel dark:text-darkCanvas'
+                : 'bg-surface dark:bg-darkSurface border border-line dark:border-darkLine text-muted dark:text-darkMuted hover:text-ink dark:hover:text-darkInk'
+            }">${f.label}</button>
+          `;
+        }).join('')}
+      </div>
+
+      <!-- Projects Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        ${filteredProjects.map((p) => `
+          <article class="group rounded-2xl border border-line dark:border-darkLine bg-surface dark:bg-darkSurface p-6 flex flex-col justify-between gap-5 hover:border-steel dark:hover:border-darkSteel transition-colors">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between gap-2 text-xs font-mono text-muted dark:text-darkMuted">
+                <span class="text-copper dark:text-darkCopper">${p.location[lang]}</span>
+                <span>${p.year}</span>
+              </div>
+              <h2 class="font-serif text-lg font-semibold leading-snug group-hover:text-steel dark:group-hover:text-darkSteel transition-colors">
+                ${p.title[lang]}
+              </h2>
+              <p class="text-sm text-muted dark:text-darkMuted leading-relaxed">
+                ${p.summary[lang]}
+              </p>
+            </div>
+            <div class="space-y-4">
+              <div class="flex flex-wrap gap-1.5">
+                ${p.tags.map((tag) => `
+                  <span class="px-2.5 py-0.5 rounded-md bg-canvas dark:bg-darkCanvas border border-line dark:border-darkLine text-[11px] font-mono text-muted dark:text-darkMuted">${tag}</span>
+                `).join('')}
+              </div>
+              <button type="button" data-open-project="${p.id}" class="inline-flex items-center gap-1.5 text-xs font-semibold text-steel dark:text-darkSteel hover:underline">
+                <span>${h.viewDetails}</span>
+                <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+              </button>
+            </div>
+          </article>
+        `).join('')}
+      </div>
+    </div>
+  `;
+}
+
+// =========================================================================
+// PAGE 3: EDUCATION (education.html)
 // =========================================================================
 function renderEducationPage() {
   const lang = state.lang;
@@ -513,7 +535,7 @@ function renderEducationPage() {
 }
 
 // =========================================================================
-// PAGE 3: WRITINGS (writings.html)
+// PAGE 4: WRITINGS (writings.html)
 // =========================================================================
 function renderWritingsPage() {
   const lang = state.lang;
@@ -736,6 +758,8 @@ function renderAll() {
   const main = document.getElementById('appMain');
   if (state.route === 'home') {
     main.innerHTML = renderHomePage();
+  } else if (state.route === 'projects') {
+    main.innerHTML = renderProjectsPage();
   } else if (state.route === 'education') {
     main.innerHTML = renderEducationPage();
   } else {
@@ -751,14 +775,6 @@ function renderAll() {
 }
 
 function bindPageEvents() {
-  const scrollProj = document.getElementById('heroScrollProjects');
-  if (scrollProj) {
-    scrollProj.addEventListener('click', () => {
-      const el = document.getElementById('projectsSection');
-      if (el) el.scrollIntoView({ behavior: 'smooth' });
-    });
-  }
-
   const heroCopy = document.getElementById('heroCopyEmail');
   if (heroCopy) {
     heroCopy.addEventListener('click', copyEmail);

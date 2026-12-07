@@ -11,6 +11,7 @@ const SITE_DATA = {
       brandSubtitle: 'M.Sc. Structural Engineer',
       nav: {
         home: 'Home',
+        projects: 'Projects',
         education: 'Education',
         writings: 'Writings',
       },
@@ -55,6 +56,12 @@ const SITE_DATA = {
           { label: 'Programming & Analysis', items: ['Python', 'C#', 'MATLAB', 'Numerical Analysis', 'Statistics', 'Optimization', 'GUI'] },
         ],
       },
+      // en:
+      projectsPage: {
+      eyebrow: 'Engineering & Computational Work',
+      title: 'Selected Projects',
+      subtitle: 'Engineering design studies, bridge assessments, and computational tools developed across academic and applied settings.',
+      },
       education: {
         eyebrow: 'Academic & Professional Path',
         title: 'Education & Experience',
@@ -97,6 +104,7 @@ const SITE_DATA = {
       brandSubtitle: 'Yüksek İnşaat Mühendisi',
       nav: {
         home: 'Anasayfa',
+        projects: 'Projeler',
         education: 'Eğitim',
         writings: 'Yazılar',
       },
@@ -140,6 +148,12 @@ const SITE_DATA = {
           { label: 'Yapı ve Modelleme', items: ['LARSA 4D', 'AutoCAD', 'BIM', 'FEM', 'İleri Yapı Analizi', 'Dijital İkiz', 'Köprüler'] },
           { label: 'Programlama ve Analiz', items: ['Python', 'C#', 'MATLAB', 'Sayısal Analiz', 'İstatistik', 'Optimizasyon', 'GUI'] },
         ],
+      },
+      // tr:
+      projectsPage: {
+      eyebrow: 'Mühendislik ve Hesaplamalı Çalışmalar',
+      title: 'Seçili Projeler',
+      subtitle: 'Akademik ve uygulamalı çalışmalarda geliştirilen mühendislik tasarımları, köprü değerlendirmeleri ve hesaplama araçları.',
       },
       education: {
         eyebrow: 'Akademik ve Mesleki Yolculuk',
