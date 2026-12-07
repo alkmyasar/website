@@ -185,40 +185,116 @@ const SITE_DATA = {
     {
       id: 'usak-bridges',
       category: 'structural',
-      year: '2022',
+      year: '2022-2023',
       location: { en: 'Uşak, TÜRKİYE', tr: 'Uşak, TÜRKİYE' },
       title: {
         en: 'Fatigue Life Assessment of a Railway Bridge',
         tr: 'Demiryolu Köprüsünün Yorulma Ömrü Tayini',
       },
       summary: {
-        en: 'Fatigue life assessment of an 1896 railway bridge via field testing, digital twin calibration, and Eurocode-based reliability analysis.',
-        tr: '1896 yapımı demiryolu köprüsünün saha testleri, dijital ikiz kalibrasyonu ve Eurocode esaslı güvenilirlik analiziyle yorulma ömrü değerlendirmesi.',
+        en: 'Fatigue life assessment of 1896 railway bridges via field testing, digital twin calibration, and Eurocode-based reliability analysis.',
+        tr: '1896 yapımı demiryolu köprülerinin saha testleri, dijital ikiz kalibrasyonu ve Eurocode esaslı güvenilirlik analiziyle yorulma ömrü değerlendirmesi.',
       },
       details: {
-        en: 'The fatigue life of a railway bridge built around 1896 was assessed. The project included field testing, digital twin calibration, and Eurocode-based reliability index and fatigue calculations.',
-        tr: '1896 civarında inşa edilen bir demiryolu köprüsünün yorulma ömrü değerlendirildi. Proje kapsamında saha testleri, dijital ikiz kalibrasyonu ile Eurocode esaslı güvenilirlik indeksi ve yorulma hesaplamaları gerçekleştirildi.',
+        en: 'The fatigue life of three railway bridges built around 1896 was assessed. The project included field testing, digital twin calibration, and Eurocode-based reliability index and fatigue calculations.',
+        tr: '1896 civarında inşa edilen üç demiryolu köprüsünün yorulma ömrü değerlendirildi. Proje kapsamında saha testleri, dijital ikiz kalibrasyonu ile Eurocode esaslı güvenilirlik indeksi ve yorulma hesaplamaları gerçekleştirildi.',
       },
-      tags: ['Eurocode', 'Fatigue Assessment', 'Structural Health Monitoring', 'Reliability Index', 'Digital Twin'],
+      tags: ['Eurocode', 'Fatigue Assessment', 'Structural Health Monitoring', 'Reliability Index', 'Digital Twin', 'LARSA'],
     },
     {
       id: 'sabiha-gokcen',
       category: 'structural',
-      year: '2022',
-      location: { en: 'Uşak, TÜRKİYE', tr: 'Uşak, TÜRKİYE' },
+      year: '2023',
+      location: { en: 'Istanbul, TÜRKİYE', tr: 'İstanbul, TÜRKİYE' },
       title: {
-        en: 'Fatigue Life Assessment of a Railway Bridge',
-        tr: 'Demiryolu Köprüsünün Yorulma Ömrü Tayini',
+        en: 'Seismic Retrofitting - Hanger Structures of TEC',
+        tr: 'Sismik Güçlendirme - TEC Askı Yapıları',
       },
       summary: {
-        en: 'Fatigue life assessment of an 1896 railway bridge via field testing, digital twin calibration, and Eurocode-based reliability analysis.',
-        tr: '1896 yapımı demiryolu köprüsünün saha testleri, dijital ikiz kalibrasyonu ve Eurocode esaslı güvenilirlik analiziyle yorulma ömrü değerlendirmesi.',
+        en: 'Seismic performance assessment and retrofitting design of engine hanger structures at TEC, covering field investigations and structural modeling.',
+        tr: 'TEC bünyesindeki motor askı yapılarının saha incelemeleri, yapısal modelleme ve sismik performans değerlendirmesi ile güçlendirme tasarımı.',
       },
       details: {
-        en: 'The fatigue life of a railway bridge built around 1896 was assessed. The project included field testing, digital twin calibration, and Eurocode-based reliability index and fatigue calculations.',
-        tr: '1896 civarında inşa edilen bir demiryolu köprüsünün yorulma ömrü değerlendirildi. Proje kapsamında saha testleri, dijital ikiz kalibrasyonu ile Eurocode esaslı güvenilirlik indeksi ve yorulma hesaplamaları gerçekleştirildi.',
+        en: 'Seismic performance assessment and structural strengthening of the engine hanger structures at Turkish Engine Center (TEC) were conducted. The project encompassed on-site field investigations, finite element modeling, seismic performance evaluation, and the design of retrofitting solutions to ensure compliance with seismic safety requirements.',
+        tr: 'Türk Motor Merkezi (TEC) bünyesindeki motor askı yapılarının deprem performansı değerlendirmesi ve yapısal güçlendirmesi gerçekleştirildi. Proje kapsamında saha incelemeleri, sonlu elemanlar modellemesi, sismik performans analizi ve deprem güvenliği gereksinimlerini karşılamaya yönelik güçlendirme tasarımı yapıldı.',
       },
-      tags: ['Eurocode', 'Fatigue Assessment', 'Structural Health Monitoring', 'Reliability Index', 'Digital Twin'],
+      tags: ['Seismic Performence Evaluation', 'Retrofitting', 'LARSA'],
+    },
+    {
+      id: 'karababa-bridge',
+      category: 'structural',
+      year: '2023-2024',
+      location: { en: 'Adıyaman, TÜRKİYE', tr: 'Adıyaman, TÜRKİYE' },
+      title: {
+        en: 'Construction Consultancy - Balanced Cantilever Karababa Bridge',
+        tr: 'Yapım Danışmanlığı - Dengeli Konsol Karababa Köprüsü',
+      },
+      summary: {
+        en: 'Construction engineering consultancy and geometry (camber) control for the balanced cantilever Karababa Bridge over the Euphrates River.',
+        tr: 'Fırat Nehri üzerindeki dengeli konsol Karababa Köprüsü için yapım mühendisliği danışmanlığı ve ano kurulum kotu (geometri) kontrolü.',
+      },
+      details: {
+        en: 'Provided construction engineering consultancy for the Karababa Bridge, a balanced cantilever prestressed concrete bridge spanning the Euphrates River between Adıyaman and Şanlıurfa. The scope included staged construction analysis, camber calculations, and geometry control to determine segment casting and erection elevations.',
+        tr: 'Adıyaman ve Şanlıurfa arasında Fırat Nehri üzerinde yer alan dengeli konsol öngerilmeli betonarme Karababa Köprüsü için yapım mühendisliği danışmanlığı verildi. Çalışma kapsamında aşamalı yapım analizi, ters sehim hesaplamaları ve anoların döküm/kurulum kotlarının tayinine yönelik geometri kontrolü gerçekleştirildi.',
+      },
+      tags: ['Balanced Cantilever Bridge', 'Consultancy', 'LARSA'],
+    },
+    {
+      id: 'beylerderesi-bridge',
+      category: 'structural',
+      year: '2023',
+      location: { en: 'Malatya, TÜRKİYE', tr: 'Malatya, TÜRKİYE' },
+      title: {
+        en: 'Seismic Retrofitting - Beylerderesi Bridge',
+        tr: 'Sismik Güçlendirme - Beylerderesi Köprüsü',
+      },
+      summary: {
+        en: 'Post-earthquake seismic retrofitting of the damaged piers and Structural Health Monitoring (SHM) system design for the Beylerderesi Masonry Bridge in Malatya.',
+        tr: 'Malatya\'daki yığma Beylerderesi Köprüsü\'nün deprem hasarlı ayakları için sismik güçlendirme ve Yapı Sağlığı İzleme (SHM) sistemi tasarımı.',
+      },
+      details: {
+        en: 'Seismic retrofitting of the Beylerderesi Masonry Bridge in Malatya. Following earthquake-induced damage to the bridge piers, retrofitting measures were designed to restore structural integrity and extend the bridge\'s operational life. Additionally, a Structural Health Monitoring (SHM) system was designed for the bridge based on an ANSYS finite element model, although the monitoring implementation phase was later cancelled.',
+        tr: 'Malatya\'daki yığma Beylerderesi Köprüsü\'nün sismik güçlendirmesi gerçekleştirildi. Deprem nedeniyle hasar gören köprü ayakları, yapının bütünlüğünü yeniden sağlamak ve hizmet ömrünü sürdürmek amacıyla güçlendirildi. Ayrıca ANSYS\'te oluşturulan model kullanılarak köprü için bir Yapı Sağlığı İzleme (SHM) sistemi tasarlandı, ancak izleme uygulamasının hayata geçirilmesi daha sonra iptal edildi.',
+      },
+      tags: ['Seismic Retrofitting', 'Structural Health Monitoring', 'ANSYS'],
+    },
+    {
+      id: 'esenler-bridge',
+      category: 'structural',
+      year: '2023',
+      location: { en: 'Istanbul, TÜRKİYE', tr: 'İstanbul, TÜRKİYE' },
+      title: {
+        en: 'Design Review of Esenler Bus Terminal Bridges Seismic Retrofitting',
+        tr: 'Esenler Otogarı Köprüleri Sismik Güçlendirme Proje Kontrolü',
+      },
+      summary: {
+        en: 'Independent design review and technical verification of the seismic retrofitting project for the Esenler Bus Terminal bridges.',
+        tr: 'Esenler Otogarı köprülerinin sismik güçlendirme projesi için bağımsız proje kontrolü ve teknik doğrulama.',
+      },
+      details: {
+        en: 'Conducted an independent technical design review for the seismic retrofitting project of the Esenler Bus Terminal bridges. The scope involved verifying structural analysis models, checking design calculations, and reviewing the proposed retrofitting details for compliance with relevant seismic codes and engineering standards.',
+        tr: 'Esenler Otogarı köprülerinin sismik güçlendirme projesi kapsamında bağımsız teknik proje kontrolü gerçekleştirildi. Çalışma; yapısal analiz modellerinin doğrulanmasını, tasarım hesaplarının kontrol edilmesini ve önerilen güçlendirme detaylarının ilgili deprem yönetmelikleri ile mühendislik standartlarına uygunluğunun incelenmesini kapsadı.',
+      },
+      tags: ['Seismic Retrofitting', 'Design Review', 'Code Compliance'],
+    },
+    {
+      id: 'golbasi-bridge',
+      category: 'structural',
+      year: '2023',
+      location: { en: 'Ankara, TÜRKİYE', tr: 'Ankara, TÜRKİYE' },
+      title: {
+        en: 'Cable Force Identification and Retensioning of Gölbaşı Pedestrian-Cycling Bridge',
+        tr: 'Gölbaşı Bisiklet-Yaya Köprüsü Kablo Kuvveti Tayini ve Yeniden Germe İşlemleri',
+      },
+      summary: {
+        en: 'Vibration-based cable tension identification via accelerometer measurements and FFT analysis, followed by cable re-tensioning for the Gölbaşı Pedestrian-Cycling Bridge.',
+        tr: 'Gölbaşı Bisiklet-Yaya Köprüsü kablolarında ivmeölçer ölçümleri ve FFT analiziyle eksenel kuvvet tayini ve yeniden germe uygulamaları.',
+      },
+      details: {
+        en: 'Conducted vibration-based cable force identification and re-tensioning operations for the Gölbaşı Pedestrian and Cycling Bridge. Acceleration measurements were recorded on the bridge cables using accelerometers, and Fast Fourier Transform (FFT) analyses were performed to extract natural frequencies. Based on the identified axial tension forces, cable re-tensioning adjustments were carried out to achieve the target design force distribution.',
+        tr: 'Gölbaşı Bisiklet ve Yaya Köprüsü\'nde titreşim esaslı kablo kuvveti tayini ve yeniden germe çalışmaları gerçekleştirildi. Köprü kablolarından ivmeölçerler yardımıyla titreşim ölçümleri alınarak doğal frekansların belirlenmesi için Hızlı Fourier Dönüşümü (FFT) analizleri yapıldı. Elde edilen eksenel yük değerleri doğrultusunda, hedeflenen tasarım kuvvet dağılımını sağlamak amacıyla kablolarda yeniden germe işlemleri uygulandı.',
+      },
+      tags: ['Cable Force Identification', 'FFT Analysis', 'Field Testing'],
     },
   ],
 
