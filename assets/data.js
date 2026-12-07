@@ -198,6 +198,7 @@ const SITE_DATA = {
       { key: 'all', label: { en: 'All', tr: 'Tümü' } },
       { key: 'structural', label: { en: 'Structural', tr: 'Yapısal' } },
       { key: 'monitoring', label: { en: 'SHM', tr: 'YSİ' } },
+      { key: 'software', label: { en: 'Software', tr: 'Yazılım' } },
     ],
   projects: [
     {
@@ -206,8 +207,8 @@ const SITE_DATA = {
       year: '2022-2023',
       location: { en: 'Uşak, TÜRKİYE', tr: 'Uşak, TÜRKİYE' },
       title: {
-        en: 'Fatigue Life Assessment of a Railway Bridge',
-        tr: 'Demiryolu Köprüsünün Yorulma Ömrü Tayini',
+        en: 'Fatigue Life Assessment of Railway Bridges in Uşak',
+        tr: 'Uşak\'ta Bulunan Demiryolu Köprüsülerinin Yorulma Ömrü Tayini',
       },
       summary: {
         en: 'Fatigue life assessment of 1896 railway bridges via field testing, digital twin calibration, and Eurocode-based reliability analysis.',
@@ -353,6 +354,25 @@ const SITE_DATA = {
       tags: ['Railway Bridges', 'Strain Gauges', 'Field Testing', 'Rail Stress', 'Custom Instrumentation', 'Track-Bridge Interaction'],
     },
     {
+      id: 'dubai-software',
+      category: 'software',
+      year: '2023',
+      location: { en: 'Dubai, UAE', tr: 'Dubai, BAE' },
+      title: {
+        en: 'Bridge Inventory Management Software for Dubai Roads and Transport Authority (RTA)',
+        tr: 'Dubai Yol ve Ulaşım Otoritesi (RTA) İçin Köprü Envanter Yönetim Yazılımı',
+      },
+      summary: {
+        en: 'Development of a bridge inventory management software for Dubai RTA, initially built on Android with Kotlin and later migrated to Windows using C# and .NET.',
+        tr: 'Dubai RTA için başlangıçta Kotlin ile Android tabanlı geliştirilen, ardından C# ve .NET ile Windows platformuna taşınan köprü envanter yönetim yazılımı.',
+      },
+      details: {
+        en: 'Developed a bridge inventory management software platform for the Dubai Roads and Transport Authority (RTA) to organize, track, and manage structural asset data. The application was initially developed for Android devices using Kotlin to support field operations, and was subsequently migrated to a Windows desktop platform built with C# and .NET to enhance performance, workflow integration, and scalability.',
+        tr: 'Dubai Yol ve Ulaşım Otoritesi (RTA) için yapısal varlık verilerini düzenlemek, takip etmek ve yönetmek amacıyla bir köprü envanter yönetim yazılımı geliştirildi. Saha operasyonlarını desteklemek üzere başlangıçta Kotlin kullanılarak Android tabanlı geliştirilen uygulama, ilerleyen süreçte performans, iş akışı entegrasyonu ve ölçeklenebilirliği artırmak amacıyla C# ve .NET teknolojileriyle Windows masaüstü platformuna taşındı.',
+      },
+      tags: ['Bridge Inventory Management', 'Software Development', 'C#,', '.NET', 'Kotlin', 'Asset Management'],
+    },
+    {
       id: 'german-bridge',
       category: 'structural',
       year: '2024',
@@ -413,7 +433,7 @@ const SITE_DATA = {
       id: 'baspinar-girders',
       category: 'structural',
       year: '2024-2025',
-      location: { en: 'Adana, TÜRKİYE', tr: 'Adana, TÜRKİYE' },
+      location: { en: 'Gaziantep, TÜRKİYE', tr: 'Gaziantep, TÜRKİYE' },
       title: {
         en: 'Condition Assessment and Reusability Evaluation of 350 Idle Beams at Başpınar OIZ',
         tr: 'Başpınar OSB\'deki 350 Atıl Kirişin Durum Tespiti ve Yeniden Kullanılabilirlik Değerlendirmesi',
@@ -451,7 +471,7 @@ const SITE_DATA = {
       id: 'kocaeli-culvert',
       category: 'monitoring',
       year: '2025-2026',
-      location: { en: 'Maraş, TÜRKİYE', tr: 'Maraş, TÜRKİYE' },
+      location: { en: 'Kocaeli, TÜRKİYE', tr: 'Kocaeli, TÜRKİYE' },
       title: {
         en: 'Structural Health Monitoring (SHM) Installation and Monthly Reporting for a Railway Culvert in Kocaeli',
         tr: 'Kocaeli\'deki Demiryolu Menfezi İçin SHM Sistemi Kurulumu ve Aylık Veri Raporlaması',
@@ -508,7 +528,7 @@ const SITE_DATA = {
       id: 'aso-bridge',
       category: 'structural',
       year: '2026',
-      location: { en: 'Kahramanmaraş, TÜRKİYE', tr: 'Kahramanmaraş, TÜRKİYE' },
+      location: { en: 'Ankara, TÜRKİYE', tr: 'Ankara, TÜRKİYE' },
       title: {
         en: 'Root cause investigation, on-site field measurements, vibration evaluation, and engineering mitigation recommendations for the Ankara Chamber of Industry (ASO) bridges.',
         tr: 'Ankara Sanayi Odası (ASO) köprülerindeki titreşim probleminin sebeplerinin irdelenmesi, saha ölçümleriyle değerlendirilmesi ve çözüm önerilerinin sunulması.',
